@@ -5,7 +5,7 @@
       "day_th": "30 พฤศจิกายน 2569",
       "dateKey": "2026-11-30",
       "savedAt": "2026-11-30T00:00:00.000Z",
-      "modifiedAt": "2026-11-28T07:40:19.990Z",
+      "modifiedAt": "2026-11-29T10:43:02.799Z",
       "teams": [
         {
           "id": 1,
@@ -14,34 +14,37 @@
           "jobNo": "Job No. JB260322",
           "depart": "06:30",
           "arrive": "08:00",
-          "members": "ปาย, ป๊อก",
+          "members": "บอย, ปาย, ป๊อก",
           "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "TSF 24",
-          "contact": "ติดต่อช่าง โด่ง  094-7467526"
+          "contact": "ติดต่อช่าง โด่ง  094-7467526",
+          "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321"
         },
         {
           "id": 2,
           "jobType": "FLANGE",
-          "site": "SCC-ERU-J.303 (Thai oil (CFP) Site)",
-          "jobNo": "Job No, JB260353 Team 1.",
+          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobNo": "Job No, JB260361 Team 1.",
           "depart": "06:00",
           "arrive": "07:00",
           "members": "คิง, บีม, อองรี",
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TTFF 24",
-          "contact": "ช่าง กับตัน 080-0471014"
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "Machine flange facing RF flange 6\"-16\""
         },
         {
           "id": 3,
           "jobType": "FLANGE",
           "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260353 Team 2.",
+          "jobNo": "Job No, JB260361 Team 2.",
           "depart": "06:00",
           "arrive": "07:00",
-          "members": "ฟีล์ม, ปลาย, แชมป์",
-          "vehicle": "ผบ 6278 (แครี่บอย)",
+          "members": "อั๋น, โอ๊ด, ปลาย",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "TOFF-12 New",
-          "contact": "ช่าง กับตัน 080-0471014"
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "Machine flange facing RF flange1/2\"- 6\""
         },
         {
           "id": 4,
@@ -50,31 +53,33 @@
           "jobNo": "Job No. JB260322",
           "depart": "06:30",
           "arrive": "08:00",
-          "members": "ทัช, บิ๊ก",
+          "members": "ทัช, โอม",
           "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "-",
-          "contact": " ช่าง โด่ง  094-7467526"
+          "contact": " ช่าง โด่ง  094-7467526",
+          "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve"
         },
         {
           "id": 5,
           "jobType": "FLANGE",
-          "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260355",
+          "site": "UCS ศรีราชา (Thaioil CFP site)",
+          "jobNo": "Job No, JB260360",
           "depart": "06:00",
           "arrive": "07:30",
-          "members": "บอย, โอ๊ด, ป๋อ",
-          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
+          "members": "บิ๊ก, แชมป์, ฟีล์ม",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "TTFF-24 (New)",
-          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+          "contact": "ช่าง โตโต้  092-3974539 ",
+          "detail": "Machine flange facing RF flange 8\"x150#   งาน   ที่อับอากาศ ในบ่"
         },
         {
           "id": 6,
           "jobType": "FLANGE",
           "site": "SCG / MOC TA",
-          "jobNo": "Job No, JB260355",
+          "jobNo": "Job No, JB260362",
           "depart": "07:00",
           "arrive": "08:00",
-          "members": "ทาม, คิว, นัฐ",
+          "members": "ทาม, คิว, ป๋อ",
           "vehicle": "ผบ 6279 (แครี่บอย)",
           "equipment": "TOFF-12",
           "contact": "ช่าง ชนาวุฒิ (คิว) SCG MOC 06-1383-8380"
@@ -130,11 +135,10 @@
       ]
     },
     {
-      "date": "29 พฤศจิกายน 2569",
-      "day_th": "29 พฤศจิกายน 2569",
+      "date": "29/11/2569",
+      "savedAt": "2026-11-29T10:43:03.851Z",
       "dateKey": "2026-11-29",
-      "savedAt": "2026-11-29T00:00:00.000Z",
-      "modifiedAt": "2026-11-28T10:39:57.346Z",
+      "modifiedAt": "2026-11-29T10:43:03.851Z",
       "teams": [
         {
           "id": 1,
@@ -11927,5 +11931,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-11-28T10:39:57.351Z"
+  "lastUpdated": "2026-11-29T10:43:03.851Z"
 }
