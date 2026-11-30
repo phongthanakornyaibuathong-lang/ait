@@ -2,90 +2,93 @@
   "teams": [
     {
       "id": 1,
-      "jobType": "STANDBY",
+      "jobType": "COLD_CUT",
       "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
       "jobNo": "Job No. JB260322",
       "depart": "06:30",
       "arrive": "08:00",
-      "members": "ปาย, ป๊อก",
-      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "members": "บอย, ปาย, ป๊อก",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "TSF 24",
-      "contact": "ติดต่อช่าง โด่ง  094-7467526"
+      "contact": "ติดต่อช่าง โด่ง  094-7467526",
+      "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321"
     },
     {
       "id": 2,
       "jobType": "FLANGE",
-      "site": "SCC-ERU-J.303 (Thai oil (CFP) Site)",
-      "jobNo": "Job No, JB260355 Team 1.",
+      "site": "SCC ศรีราชา (Thaioil CFP Site)",
+      "jobNo": "Job No, JB260361 Team 1.",
       "depart": "06:00",
       "arrive": "07:00",
-      "members": "คิง, บีม, อองรี",
+      "members": "เป้, บีม, อองรี",
       "vehicle": "ผบ 6278 (แครี่บอย)",
       "equipment": "TTFF 24",
-      "contact": " ตาม กษิดิ์เดช 099-0129797",
-      "detail": "Machine flange facing RF flange 6\"-16\""
+      "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+      "detail": "Machine flange facing RF flange 6\"-16\"",
+      "locname": ""
     },
     {
       "id": 3,
       "jobType": "FLANGE",
       "site": "SCC ศรีราชา (Thaioil CFP Site)",
-      "jobNo": "Job No, JB260355 Team 2.",
+      "jobNo": "Job No, JB260361 Team 2.",
       "depart": "06:00",
       "arrive": "07:00",
-      "members": "ฟีล์ม, ปลาย, โอ๊ด",
+      "members": "อั๋น, โอ๊ด, ปลาย",
       "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
       "equipment": "TOFF-12 New",
-      "contact": " ตาม กษิดิ์เดช 099-0129797",
-      "detail": "Machine flange facing RF flange 6\"-16\""
+      "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+      "detail": "Machine flange facing RF flange1/2\"- 6\""
     },
     {
       "id": 4,
-      "jobType": "STANDBY",
+      "jobType": "COLD_CUT",
       "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
       "jobNo": "Job No. JB260322",
       "depart": "06:30",
       "arrive": "08:00",
-      "members": "ทัช, บิ๊ก",
-      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "members": "ทัช, โอม",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "-",
-      "contact": " ช่าง โด่ง  094-7467526"
+      "contact": " ช่าง โด่ง  094-7467526",
+      "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve"
     },
     {
       "id": 5,
-      "jobType": "STANDBY",
-      "site": "SCC ศรีราชา (Thaioil CFP Site)",
-      "jobNo": "Job No, JB260355",
+      "jobType": "FLANGE",
+      "site": "UCS ศรีราชา (Thaioil CFP site)",
+      "jobNo": "Job No, JB260360",
       "depart": "06:00",
       "arrive": "07:30",
-      "members": "บอย, โอ๊ด, ป๋อ",
-      "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
+      "members": "บิ๊ก, แชมป์, ฟีล์ม",
+      "vehicle": "ผบ 6279 (แครี่บอย)",
       "equipment": "TTFF-24 (New)",
-      "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+      "contact": "ช่าง โตโต้  092-3974539 ",
+      "detail": "Machine flange facing RF flange 8\"x150#   งาน   ที่อับอากาศ ในบ่"
     },
     {
       "id": 6,
       "jobType": "FLANGE",
       "site": "SCG / MOC TA",
-      "jobNo": "Job No, JB260355",
+      "jobNo": "Job No, JB260362",
       "depart": "07:00",
       "arrive": "08:00",
-      "members": "ทาม, นัฐ, แชมป์",
-      "vehicle": "ผบ 6279 (แครี่บอย)",
+      "members": "ทาม, คิว, ป๋อ",
+      "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
       "equipment": "TOFF-12",
-      "contact": "ช่าง ชนาวุฒิ (คิว) SCG MOC 06-1383-8380",
-      "detail": "Machine flange facing RF flange 1/2\"-6 \" "
+      "contact": "ช่าง ชนาวุฒิ (คิว) SCG MOC 06-1383-8380"
     },
     {
       "id": 7,
       "jobType": "STANDBY",
-      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-      "jobNo": "Job No. JB260357 ",
-      "depart": "06:30",
-      "arrive": "08:00",
-      "members": "เป้, อั๋น, เอิร์ก",
-      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
-      "equipment": "TSF 12",
-      "contact": "ช่าง โด่ง  094-7467526"
+      "site": "",
+      "jobNo": "",
+      "depart": "",
+      "arrive": "",
+      "members": "",
+      "vehicle": "",
+      "equipment": "",
+      "contact": ""
     },
     {
       "id": 8,
@@ -124,7 +127,7 @@
       "contact": ""
     }
   ],
-  "lastUpdated": "2026-11-29T10:45:36.443Z",
+  "lastUpdated": "2026-11-30T10:09:08.306Z",
   "updatedBy": "Nine",
-  "date": "29/11/2569"
+  "date": "30/11/2569"
 }
