@@ -5,7 +5,7 @@
       "day_th": "2 ธันวาคม 2569",
       "dateKey": "2026-12-02",
       "savedAt": "2026-12-02T00:00:00.000Z",
-      "modifiedAt": "2026-12-01T07:22:57.876Z",
+      "modifiedAt": "2026-12-01T10:15:24.025Z",
       "teams": [
         {
           "id": 1,
@@ -83,7 +83,7 @@
           "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
           "equipment": "TOFF-12",
           "contact": "ช่าง ชนาวุฒิ (คิว) SCG MOC 06-1383-8380",
-          "detail": "Machine flange facing RF flange 1/2\"-6 \" งาน TA"
+          "detail": "Machine flange facing RF flange 1/2\"-6 \" งาน TA\n\nรอลูกค้า Confirm เข้างาน"
         },
         {
           "id": 7,
@@ -139,9 +139,9 @@
     },
     {
       "date": "1/12/2569",
-      "savedAt": "2026-12-01T07:22:58.841Z",
+      "savedAt": "2026-12-01T10:15:24.032Z",
       "dateKey": "2026-12-01",
-      "modifiedAt": "2026-12-01T07:22:58.841Z",
+      "modifiedAt": "2026-12-01T10:15:24.032Z",
       "teams": [
         {
           "id": 1,
@@ -11939,5 +11939,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-01T07:22:58.841Z"
+  "lastUpdated": "2026-12-01T10:15:24.032Z"
 }
