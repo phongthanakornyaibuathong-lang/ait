@@ -5,20 +5,20 @@
       "day_th": "3 ธันวาคม 2569",
       "dateKey": "2026-12-03",
       "savedAt": "2026-12-03T00:00:00.000Z",
-      "modifiedAt": "2026-12-02T10:47:46.161Z",
+      "modifiedAt": "2026-12-02T10:55:22.496Z",
       "teams": [
         {
           "id": 1,
           "jobType": "COLD_CUT",
           "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
           "jobNo": "Job No. JB260322",
-          "depart": "06:30",
-          "arrive": "08:00",
+          "depart": "05:30",
+          "arrive": "06:30",
           "members": "ปาย, ป๊อก",
           "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "TSF 24",
           "contact": "ติดต่อช่าง โด่ง  094-7467526",
-          "detail": "ดูแลงาน งานตัดสลับValve ประกอบติดตั้ง Valve"
+          "detail": "ดูแลงาน งานตัดสลับValve ประกอบติดตั้ง Valve \nถึงจุดงาน 07:00 น."
         },
         {
           "id": 2,
@@ -41,7 +41,7 @@
           "depart": "06:00",
           "arrive": "07:00",
           "members": "อั๋น, โอ๊ด, ปลาย",
-          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
           "equipment": "TOFF-12 New",
           "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
           "detail": "Machine flange facing RF flange 1/2\"- 6\""
@@ -51,13 +51,13 @@
           "jobType": "COLD_CUT",
           "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
           "jobNo": "Job No. JB260322",
-          "depart": "06:30",
-          "arrive": "08:00",
+          "depart": "05:30",
+          "arrive": "06:30",
           "members": "ทัช, โอม",
           "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "-",
           "contact": " ช่าง โด่ง  094-7467526",
-          "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve ประกอบติดตั้ง Valve"
+          "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve ประกอบติดตั้ง Valve\nถึงจุดงาน 07:00 น."
         },
         {
           "id": 5,
@@ -118,7 +118,7 @@
           "jobNo": "Job No. JB260359",
           "depart": "08:30",
           "arrive": "08:30",
-          "members": "บอย, นัฐ",
+          "members": "บอย",
           "vehicle": "",
           "equipment": "",
           "contact": "",
@@ -126,23 +126,24 @@
         },
         {
           "id": 10,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": " ",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "ลาป่วย",
-          "contact": ""
+          "jobType": "OTHER",
+          "site": "Thai Oil ",
+          "jobNo": " จัดของงาน บูธ",
+          "depart": "13:00",
+          "arrive": "14:30",
+          "members": "กรานต์, นัฐ",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "equipment": "เครื่องมือสำหรับออกบูช",
+          "contact": "ช่าง นนท์",
+          "detail": "จัดเครื่องมือ"
         }
       ]
     },
     {
       "date": "2/12/2569",
-      "savedAt": "2026-12-02T10:47:46.170Z",
+      "savedAt": "2026-12-02T10:55:22.503Z",
       "dateKey": "2026-12-02",
-      "modifiedAt": "2026-12-02T10:47:46.170Z",
+      "modifiedAt": "2026-12-02T10:55:22.503Z",
       "teams": [
         {
           "id": 1,
@@ -11944,5 +11945,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-02T10:47:46.170Z"
+  "lastUpdated": "2026-12-02T10:55:22.503Z"
 }
