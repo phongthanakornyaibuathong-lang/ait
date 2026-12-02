@@ -11,7 +11,7 @@
       "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "TSF 24",
       "contact": "ติดต่อช่าง โด่ง  094-7467526",
-      "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321\nงานสลับ Valve"
+      "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321\nงาน สลับ Valve"
     },
     {
       "id": 2,
@@ -54,16 +54,16 @@
     },
     {
       "id": 5,
-      "jobType": "FLANGE",
-      "site": "UCS ศรีราชา (Thaioil CFP site)",
-      "jobNo": "Job No, JB260360",
-      "depart": "06:00",
-      "arrive": "07:30",
-      "members": "บิ๊ก, แชมป์, ฟีล์ม",
-      "vehicle": "ผบ 6279 (แครี่บอย)",
-      "equipment": "TTFF-24 (New)",
-      "contact": "ช่าง โตโต้  092-3974539 ",
-      "detail": "Machine flange facing RF flange 6\"x150# งาน ที่อับอากาศ ในบ่"
+      "jobType": "OTHER",
+      "site": "SCC ศรีราชา (Thai oil CFP Site)",
+      "jobNo": "Job No, JB260365",
+      "depart": "06:30",
+      "arrive": "08:00",
+      "members": "บิ๊ก",
+      "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+      "equipment": "-",
+      "contact": "ช่าง มีน 095-8895865",
+      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ. 4 Lucky\nไปกับทีม นัด"
     },
     {
       "id": 6,
@@ -72,34 +72,37 @@
       "jobNo": "Job No, JB260362",
       "depart": "07:00",
       "arrive": "08:00",
-      "members": "ทาม, คิว, ป๋อ",
+      "members": "ทาม, คิว, เอิร์ก",
       "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
       "equipment": "TOFF-12",
-      "contact": "ช่าง ชนาวุฒิ (คิว) SCG MOC 06-1383-8380"
+      "contact": "ช่าง ชนาวุฒิ (คิว) SCG MOC 06-1383-8380",
+      "detail": "Machine flange facing RF flange 1/2\"-6 \" งาน TA\n\nรอลูกค้า Confirm เข้างาน"
     },
     {
       "id": 7,
-      "jobType": "STANDBY",
-      "site": "",
-      "jobNo": "",
-      "depart": "",
-      "arrive": "",
-      "members": "",
-      "vehicle": "",
-      "equipment": "",
-      "contact": ""
+      "jobType": "BOLT",
+      "site": "Thai Lube",
+      "jobNo": "Job No, JB260364",
+      "depart": "06:30",
+      "arrive": "08:00",
+      "members": "คิง, แชมป์, ฟีล์ม",
+      "vehicle": "ผบ 6279 (แครี่บอย)",
+      "equipment": "Hydraulic torque Air.",
+      "contact": "ช่าง เอฟ ศรัณย์ 093-3395087",
+      "detail": "Torque bolt Flange 12“300 =1100Nm 16”300 = 1508 Nm\nเจอที่หน้า Thai Lube คนขับเอาใบขับขี่ไปด้วย"
     },
     {
       "id": 8,
-      "jobType": "STANDBY",
-      "site": "",
-      "jobNo": "",
-      "depart": "",
-      "arrive": "",
-      "members": "",
-      "vehicle": "",
-      "equipment": "",
-      "contact": "ช่าง นันทวัฒ SCG MOC 093-0832338"
+      "jobType": "BOLT",
+      "site": "SCC ศรีราชา (Thaioil CFP Site)",
+      "jobNo": "Job No, JB260363",
+      "depart": "06:30",
+      "arrive": "08:00",
+      "members": "นัฐ, ดำ, ป๋อ",
+      "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+      "equipment": "Hydraulic torque Ele.",
+      "contact": "ช่าง มีน 095-8895865",
+      "detail": "Loosen Bolt Tube plug sheet E-10639   1-3/8\"x12UNF     AF 42 mm. "
     },
     {
       "id": 9,
@@ -126,7 +129,7 @@
       "contact": ""
     }
   ],
-  "lastUpdated": "2026-12-01T10:15:24.980Z",
+  "lastUpdated": "2026-12-02T10:36:41.808Z",
   "updatedBy": "Nine",
-  "date": "1/12/2569"
+  "date": "2/12/2569"
 }
