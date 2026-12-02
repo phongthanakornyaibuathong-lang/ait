@@ -5,7 +5,7 @@
       "day_th": "3 ธันวาคม 2569",
       "dateKey": "2026-12-03",
       "savedAt": "2026-12-03T00:00:00.000Z",
-      "modifiedAt": "2026-12-02T10:36:41.794Z",
+      "modifiedAt": "2026-12-02T10:43:49.576Z",
       "teams": [
         {
           "id": 1,
@@ -14,10 +14,11 @@
           "jobNo": "Job No. JB260322",
           "depart": "06:30",
           "arrive": "08:00",
-          "members": "บอย, ปาย, ป๊อก",
+          "members": "ปาย, ป๊อก",
           "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "TSF 24",
-          "contact": "ติดต่อช่าง โด่ง  094-7467526"
+          "contact": "ติดต่อช่าง โด่ง  094-7467526",
+          "detail": "ดูแลงาน งานตัดสลับValve ประกอบติดตั้ง Valve"
         },
         {
           "id": 2,
@@ -29,7 +30,8 @@
           "members": "เป้, บีม, อองรี",
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TTFF 24",
-          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "Machine flange facing RF flange 6\"-16\""
         },
         {
           "id": 3,
@@ -41,7 +43,8 @@
           "members": "อั๋น, โอ๊ด, ปลาย",
           "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "TOFF-12 New",
-          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "Machine flange facing RF flange 1/2\"- 6\""
         },
         {
           "id": 4,
@@ -53,7 +56,8 @@
           "members": "ทัช, โอม",
           "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "-",
-          "contact": " ช่าง โด่ง  094-7467526"
+          "contact": " ช่าง โด่ง  094-7467526",
+          "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve ประกอบติดตั้ง Valve"
         },
         {
           "id": 5,
@@ -65,43 +69,47 @@
           "members": "บิ๊ก",
           "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
           "equipment": "-",
-          "contact": "ช่าง มีน 095-8895865"
+          "contact": "ช่าง มีน 095-8895865",
+          "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
         },
         {
           "id": 6,
           "jobType": "FLANGE",
           "site": "SCG / MOC TA",
           "jobNo": "Job No, JB260362",
-          "depart": "07:00",
-          "arrive": "08:00",
+          "depart": "08:30",
+          "arrive": "09:00",
           "members": "ทาม, คิว, เอิร์ก",
           "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
           "equipment": "TOFF-12",
-          "contact": "ช่าง ชนาวุฒิ (คิว) SCG MOC 06-1383-8380"
+          "contact": "ช่าง ชนาวุฒิ (คิว) SCG MOC 06-1383-8380",
+          "detail": "เอาเครื่องมือออกจากหน้างาน"
         },
         {
           "id": 7,
-          "jobType": "BOLT",
-          "site": "Thai Lube",
-          "jobNo": "Job No, JB260364",
+          "jobType": "FLANGE",
+          "site": "SCC-ERU-J.303 (Thai oil (CFP) Site )",
+          "jobNo": "Job No, JB260366",
           "depart": "06:30",
           "arrive": "08:00",
           "members": "คิง, แชมป์, ฟีล์ม",
           "vehicle": "ผบ 6279 (แครี่บอย)",
           "equipment": "Hydraulic torque Air.",
-          "contact": "ช่าง เอฟ ศรัณย์ 093-3395087"
+          "contact": " ช่าง  แมน 092-4872719",
+          "detail": "Machine flange face 18\"#150 FF = 2fl.  RF   = 1 fl."
         },
         {
           "id": 8,
-          "jobType": "BOLT",
-          "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260363",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "นัฐ, ดำ, ป๋อ",
-          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
-          "equipment": "Hydraulic torque Ele.",
-          "contact": "ช่าง มีน 095-8895865"
+          "jobType": "OTHER",
+          "site": "ศูนย์โตโยต้า โขดหิน",
+          "jobNo": "-",
+          "depart": "08:30",
+          "arrive": "09:00",
+          "members": "ป๋อ",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "equipment": "-",
+          "contact": "-",
+          "detail": "เข้าศูนย์เช็คระยะ "
         },
         {
           "id": 9,
@@ -131,9 +139,9 @@
     },
     {
       "date": "2/12/2569",
-      "savedAt": "2026-12-02T10:36:42.704Z",
+      "savedAt": "2026-12-02T10:43:49.583Z",
       "dateKey": "2026-12-02",
-      "modifiedAt": "2026-12-02T10:36:42.704Z",
+      "modifiedAt": "2026-12-02T10:43:49.583Z",
       "teams": [
         {
           "id": 1,
@@ -11935,5 +11943,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-02T10:36:42.704Z"
+  "lastUpdated": "2026-12-02T10:43:49.583Z"
 }
