@@ -5,7 +5,7 @@
       "day_th": "3 ธันวาคม 2569",
       "dateKey": "2026-12-03",
       "savedAt": "2026-12-03T00:00:00.000Z",
-      "modifiedAt": "2026-12-02T10:43:49.576Z",
+      "modifiedAt": "2026-12-02T10:46:22.642Z",
       "teams": [
         {
           "id": 1,
@@ -113,15 +113,16 @@
         },
         {
           "id": 9,
-          "jobType": "STANDBY",
-          "site": "",
+          "jobType": "FLANGE",
+          "site": "AITs work shop ระยอง",
           "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
+          "depart": "08:30",
+          "arrive": "08:30",
+          "members": "บอย, นัฐ",
           "vehicle": "",
           "equipment": "",
-          "contact": ""
+          "contact": "",
+          "detail": "ซ่อมเครื่องมือ Flange Face ของลูกค้า STECON"
         },
         {
           "id": 10,
@@ -139,9 +140,9 @@
     },
     {
       "date": "2/12/2569",
-      "savedAt": "2026-12-02T10:43:50.512Z",
+      "savedAt": "2026-12-02T10:46:22.649Z",
       "dateKey": "2026-12-02",
-      "modifiedAt": "2026-12-02T10:43:50.512Z",
+      "modifiedAt": "2026-12-02T10:46:22.649Z",
       "teams": [
         {
           "id": 1,
@@ -11943,5 +11944,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-02T10:43:50.512Z"
+  "lastUpdated": "2026-12-02T10:46:22.649Z"
 }
