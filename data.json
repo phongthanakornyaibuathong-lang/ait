@@ -5,13 +5,13 @@
       "jobType": "COLD_CUT",
       "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
       "jobNo": "Job No. JB260322",
-      "depart": "06:30",
-      "arrive": "08:00",
-      "members": "บอย, ปาย, ป๊อก",
+      "depart": "05:30",
+      "arrive": "06:30",
+      "members": "ปาย, ป๊อก",
       "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "TSF 24",
       "contact": "ติดต่อช่าง โด่ง  094-7467526",
-      "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321\nงาน สลับ Valve"
+      "detail": "ดูแลงาน งานตัดสลับValve ประกอบติดตั้ง Valve \nถึงจุดงาน 07:00 น."
     },
     {
       "id": 2,
@@ -34,23 +34,23 @@
       "depart": "06:00",
       "arrive": "07:00",
       "members": "อั๋น, โอ๊ด, ปลาย",
-      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
       "equipment": "TOFF-12 New",
       "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
-      "detail": "Machine flange facing RF flange 1/2\"-6\""
+      "detail": "Machine flange facing RF flange 1/2\"- 6\""
     },
     {
       "id": 4,
       "jobType": "COLD_CUT",
       "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
       "jobNo": "Job No. JB260322",
-      "depart": "06:30",
-      "arrive": "08:00",
+      "depart": "05:30",
+      "arrive": "06:30",
       "members": "ทัช, โอม",
       "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "-",
       "contact": " ช่าง โด่ง  094-7467526",
-      "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve"
+      "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve ประกอบติดตั้ง Valve\nถึงจุดงาน 07:00 น."
     },
     {
       "id": 5,
@@ -63,73 +63,75 @@
       "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
       "equipment": "-",
       "contact": "ช่าง มีน 095-8895865",
-      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ. 4 Lucky\nไปกับทีม นัด"
+      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
     },
     {
       "id": 6,
       "jobType": "FLANGE",
       "site": "SCG / MOC TA",
       "jobNo": "Job No, JB260362",
-      "depart": "07:00",
-      "arrive": "08:00",
+      "depart": "08:30",
+      "arrive": "09:00",
       "members": "ทาม, คิว, เอิร์ก",
       "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
       "equipment": "TOFF-12",
       "contact": "ช่าง ชนาวุฒิ (คิว) SCG MOC 06-1383-8380",
-      "detail": "Machine flange facing RF flange 1/2\"-6 \" งาน TA\n\nรอลูกค้า Confirm เข้างาน"
+      "detail": "เอาเครื่องมือออกจากหน้างาน"
     },
     {
       "id": 7,
-      "jobType": "BOLT",
-      "site": "Thai Lube",
-      "jobNo": "Job No, JB260364",
+      "jobType": "FLANGE",
+      "site": "SCC-ERU-J.303 (Thai oil (CFP) Site )",
+      "jobNo": "Job No, JB260366",
       "depart": "06:30",
       "arrive": "08:00",
       "members": "คิง, แชมป์, ฟีล์ม",
       "vehicle": "ผบ 6279 (แครี่บอย)",
       "equipment": "Hydraulic torque Air.",
-      "contact": "ช่าง เอฟ ศรัณย์ 093-3395087",
-      "detail": "Torque bolt Flange 12“300 =1100Nm 16”300 = 1508 Nm\nเจอที่หน้า Thai Lube คนขับเอาใบขับขี่ไปด้วย"
+      "contact": " ช่าง  แมน 092-4872719",
+      "detail": "Machine flange face 18\"#150 FF = 2fl.  RF   = 1 fl."
     },
     {
       "id": 8,
-      "jobType": "BOLT",
-      "site": "SCC ศรีราชา (Thaioil CFP Site)",
-      "jobNo": "Job No, JB260363",
-      "depart": "06:30",
-      "arrive": "08:00",
-      "members": "นัฐ, ดำ, ป๋อ",
-      "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
-      "equipment": "Hydraulic torque Ele.",
-      "contact": "ช่าง มีน 095-8895865",
-      "detail": "Loosen Bolt Tube plug sheet E-10639   1-3/8\"x12UNF     AF 42 mm. "
+      "jobType": "OTHER",
+      "site": "ศูนย์โตโยต้า โขดหิน",
+      "jobNo": "-",
+      "depart": "08:30",
+      "arrive": "09:00",
+      "members": "ป๋อ",
+      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "equipment": "-",
+      "contact": "-",
+      "detail": "เข้าศูนย์เช็คระยะ "
     },
     {
       "id": 9,
-      "jobType": "STANDBY",
-      "site": "",
-      "jobNo": "",
-      "depart": "",
-      "arrive": "",
-      "members": "",
+      "jobType": "FLANGE",
+      "site": "AITs work shop ระยอง",
+      "jobNo": "Job No. JB260359",
+      "depart": "08:30",
+      "arrive": "08:30",
+      "members": "บอย",
       "vehicle": "",
       "equipment": "",
-      "contact": ""
+      "contact": "",
+      "detail": "ซ่อมเครื่องมือ Flange Face ของลูกค้า STECON"
     },
     {
       "id": 10,
-      "jobType": "STANDBY",
-      "site": "",
-      "jobNo": " ",
-      "depart": "",
-      "arrive": "",
-      "members": "",
-      "vehicle": "",
-      "equipment": "ลาป่วย",
-      "contact": ""
+      "jobType": "OTHER",
+      "site": "Thai Oil ",
+      "jobNo": " จัดของงาน บูธ",
+      "depart": "13:00",
+      "arrive": "14:30",
+      "members": "กรานต์, นัฐ",
+      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "equipment": "เครื่องมือสำหรับออกบูช",
+      "contact": "ช่าง นนท์",
+      "detail": "จัดเครื่องมือ"
     }
   ],
-  "lastUpdated": "2026-12-02T10:55:23.539Z",
+  "lastUpdated": "2026-12-03T12:04:02.347Z",
   "updatedBy": "Nine",
-  "date": "2/12/2569"
+  "date": "3/12/2569"
 }
