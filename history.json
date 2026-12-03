@@ -1,11 +1,149 @@
 {
   "history": [
     {
-      "date": "3 ธันวาคม 2569",
-      "day_th": "3 ธันวาคม 2569",
+      "date": "4 ธันวาคม 2569",
+      "day_th": "4 ธันวาคม 2569",
+      "dateKey": "2026-12-04",
+      "savedAt": "2026-12-04T00:00:00.000Z",
+      "modifiedAt": "2026-12-03T12:04:02.321Z",
+      "teams": [
+        {
+          "id": 1,
+          "jobType": "COLD_CUT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260322",
+          "depart": "05:30",
+          "arrive": "06:30",
+          "members": "ปาย, ป๊อก",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "TSF 24",
+          "contact": "ติดต่อช่าง โด่ง  094-7467526",
+          "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321\nประสานงานประชุม และดูแลงาน งานตัดสลับValve"
+        },
+        {
+          "id": 2,
+          "jobType": "FLANGE",
+          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobNo": "Job No, JB260361 Team 1.",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "เป้, บีม, อองรี",
+          "vehicle": "ผบ 6278 (แครี่บอย)",
+          "equipment": "TTFF 24",
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "Machine flange facing RF flange 6\"-16\""
+        },
+        {
+          "id": 3,
+          "jobType": "FLANGE",
+          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobNo": "Job No, JB260361 Team 2.",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "อั๋น, โอ๊ด, ปลาย",
+          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TOFF-12 New",
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "Machine flange facing RF flange 1/2\"-6\""
+        },
+        {
+          "id": 4,
+          "jobType": "COLD_CUT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260322",
+          "depart": "05:30",
+          "arrive": "06:30",
+          "members": "ทัช, โอม",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "-",
+          "contact": " ช่าง โด่ง  094-7467526",
+          "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve"
+        },
+        {
+          "id": 5,
+          "jobType": "OTHER",
+          "site": "SCC ศรีราชา (Thai oil CFP Site)",
+          "jobNo": "Job No, JB260365",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "บิ๊ก",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "-",
+          "contact": "ช่าง มีน 095-8895865",
+          "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
+        },
+        {
+          "id": 6,
+          "jobType": "FLANGE",
+          "site": "Shino thai  แหลมฉบัง  (yard 32 ไร่)",
+          "jobNo": "Job No, JB2603xx",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "ทาม, แชมป์, บีม",
+          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TOFF-12",
+          "contact": "ช่าง ",
+          "detail": "Machine flange facing RF flange 1/2\"- 6\""
+        },
+        {
+          "id": 7,
+          "jobType": "FLANGE",
+          "site": "SCC-ERU-J.303 (Thai oil (CFP) Site )",
+          "jobNo": "Job No, JB260366",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "บอย, คิง, ฟีล์ม",
+          "vehicle": "ผบ 6279 (แครี่บอย)",
+          "equipment": "Hydraulic torque Air.",
+          "contact": " ช่าง  แมน 092-4872719",
+          "detail": "Machine flange face 18\"#150 FF = 2fl. RF   = 1 fl."
+        },
+        {
+          "id": 8,
+          "jobType": "OTHER",
+          "site": "ศูนย์โตโยต้า โขดหิน",
+          "jobNo": "-",
+          "depart": "08:30",
+          "arrive": "09:00",
+          "members": "เอิร์ก",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "equipment": "-",
+          "contact": "-",
+          "detail": "เข้าศูนย์เช็คระยะ"
+        },
+        {
+          "id": 9,
+          "jobType": "FLANGE",
+          "site": "IRPC RDCC Unit 53",
+          "jobNo": "Site survey Open Manway",
+          "depart": "13:00",
+          "arrive": "14:00",
+          "members": "กรานต์, นัฐ",
+          "vehicle": "",
+          "equipment": "",
+          "contact": "ช่าง ธีรชัย 086-8176264  ",
+          "detail": "พี่ต้อมไปด้วย รถกระบะ Ford สีส้ม ทะเบียนรถ กธ 2345 กทม"
+        },
+        {
+          "id": 10,
+          "jobType": "OTHER",
+          "site": "Thai Oil ",
+          "jobNo": " จัดของงาน บูธ",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "กรานต์, ป๋อ",
+          "vehicle": "งค-1643 (เก๋ง BYD)",
+          "equipment": "เครื่องมือสำหรับออกบูช",
+          "contact": "ช่าง นนท์",
+          "detail": "ออกงานบูธ"
+        }
+      ]
+    },
+    {
+      "date": "3/12/2569",
+      "savedAt": "2026-12-03T12:04:02.347Z",
       "dateKey": "2026-12-03",
-      "savedAt": "2026-12-03T00:00:00.000Z",
-      "modifiedAt": "2026-12-02T10:55:22.496Z",
+      "modifiedAt": "2026-12-03T12:04:02.347Z",
       "teams": [
         {
           "id": 1,
@@ -11814,136 +11952,7 @@
           "contact": ""
         }
       ]
-    },
-    {
-      "date": "25/8/2569",
-      "savedAt": "2026-08-25T10:58:26.152Z",
-      "dateKey": "2026-08-25",
-      "modifiedAt": "2026-08-25T10:58:26.152Z",
-      "teams": [
-        {
-          "id": 1,
-          "jobType": "BOLT",
-          "site": "INSEE/ Offshore",
-          "jobNo": "Job No JB260187",
-          "depart": "",
-          "arrive": "",
-          "members": "ทาม",
-          "vehicle": "",
-          "equipment": "Hydraulic torque",
-          "contact": "ช่าง พรเทพ ตือ INSEE 065-9494555"
-        },
-        {
-          "id": 2,
-          "jobType": "FLANGE",
-          "site": "SCC  ศรีราชา (WorkShop)",
-          "jobNo": "Job No JB260226 Lot.15",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "กาน(นำ), ปลาย, ป๊อก",
-          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
-          "equipment": "TOFF-12",
-          "contact": "ติดต่อ ช่าง เพียว เพิ่มพงศ์ 0926216363"
-        },
-        {
-          "id": 3,
-          "jobType": "FLANGE",
-          "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No JB260228 Lot.16  ",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "บิ๊ก, บีม, โอ๊ด",
-          "vehicle": "ผบ 6278 (แครี่บอย)",
-          "equipment": "TOFF-12",
-          "contact": "ช่าง กับตัน 080-0471014"
-        },
-        {
-          "id": 4,
-          "jobType": "FLANGE",
-          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-          "jobNo": "Job No JB260229  RTJ Lot.12",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "บอย, คิว, เอิร์ก",
-          "vehicle": "ผบ 6279 (แครี่บอย)",
-          "equipment": "TTFF-40",
-          "contact": "ติดต่อช่าง โด่ง  094-7467526"
-        },
-        {
-          "id": 5,
-          "jobType": "COLD_CUT",
-          "site": "Shino thai (Work shop) บ้านฉาง",
-          "jobNo": "Job No JB260225 Lot. 7  ",
-          "depart": "07:00",
-          "arrive": "08:00",
-          "members": "อั๋น, ปาย, ธีร์",
-          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
-          "equipment": "TSF 24, TSF 12,",
-          "contact": "ช่างสุตนันท์ 088-3929010"
-        },
-        {
-          "id": 6,
-          "jobType": "COLD_CUT",
-          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-          "jobNo": "Job No JB260220 Lot. 5",
-          "depart": "08:30",
-          "arrive": "09:30",
-          "members": "คิง, ฟีล์ม, เฟิร์ส",
-          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-          "equipment": "TSF 18, TTFF 24, TOFF 12",
-          "contact": " ติดต่อช่าง โด่ง  094-7467526"
-        },
-        {
-          "id": 7,
-          "jobType": "FLANGE",
-          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-          "jobNo": "Job No JB260230   RF Lot.13",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "เป้, โอม, ต้าร์",
-          "vehicle": "ผบ 6279 (แครี่บอย)",
-          "equipment": "TTFF-24 (New)",
-          "contact": " ติดต่อช่าง โด่ง  094-7467526",
-          "detail": " Machine RF Flange 16\" 1500# "
-        },
-        {
-          "id": 8,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 9,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 10,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": " ",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-02T10:55:23.539Z"
+  "lastUpdated": "2026-12-03T12:04:02.347Z"
 }
