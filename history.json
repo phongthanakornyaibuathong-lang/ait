@@ -5,7 +5,7 @@
       "day_th": "8 ธันวาคม 2569",
       "dateKey": "2026-12-08",
       "savedAt": "2026-12-08T00:00:00.000Z",
-      "modifiedAt": "2026-12-07T08:51:32.337Z",
+      "modifiedAt": "2026-12-07T08:59:37.635Z",
       "teams": [
         {
           "id": 1,
@@ -88,58 +88,60 @@
         {
           "id": 7,
           "jobType": "FLANGE",
-          "site": "SCC-ERU-J.303 (Thai oil (CFP) Site )",
-          "jobNo": "Job No, JB260366",
+          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobNo": "Job No, JB260372",
           "depart": "06:30",
           "arrive": "08:00",
-          "members": "บอย, คิง, ฟีล์ม",
-          "vehicle": "ผบ 6279 (แครี่บอย)",
-          "equipment": "Hydraulic torque Air.",
-          "contact": " ช่าง  แมน 092-4872719"
+          "members": "ฟีล์ม, แชมป์, ป๊อก",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "equipment": "TOFF-12",
+          "contact": "ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014",
+          "detail": "Machine flange facing RF flange 1/2\"- 6\""
         },
         {
           "id": 8,
-          "jobType": "OTHER",
-          "site": "ศูนย์โตโยต้า โขดหิน",
-          "jobNo": "-",
-          "depart": "08:30",
-          "arrive": "09:00",
-          "members": "เอิร์ก",
-          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "jobType": "TRAINING",
+          "site": "INSEE Shop",
+          "jobNo": "Train Lifting",
+          "depart": "07:00",
+          "arrive": "08:00",
+          "members": "ทาม",
+          "vehicle": "งค-1643 (เก๋ง BYD)",
           "equipment": "-",
-          "contact": "-"
+          "contact": "ช่าง พรเทพ ตือ INSEE 065-9494555",
+          "detail": "อบรม Lifting INSEE Shop\nให้ ถั่วแดงไปส่ง"
         },
         {
           "id": 9,
-          "jobType": "FLANGE",
-          "site": "IRPC RDCC Unit 53",
-          "jobNo": "Site survey Open Manway",
-          "depart": "13:00",
-          "arrive": "14:00",
-          "members": "กรานต์, นัฐ",
+          "jobType": "STANDBY",
+          "site": "",
+          "jobNo": "",
+          "depart": "",
+          "arrive": "",
+          "members": "",
           "vehicle": "",
           "equipment": "",
-          "contact": "ช่าง ธีรชัย 086-8176264  "
+          "contact": ""
         },
         {
           "id": 10,
-          "jobType": "OTHER",
-          "site": "Thai Oil ",
-          "jobNo": " จัดของงาน บูธ",
-          "depart": "06:00",
-          "arrive": "07:00",
-          "members": "กรานต์, ป๋อ",
-          "vehicle": "งค-1643 (เก๋ง BYD)",
-          "equipment": "เครื่องมือสำหรับออกบูช",
-          "contact": "ช่าง นนท์"
+          "jobType": "STANDBY",
+          "site": "",
+          "jobNo": "",
+          "depart": "",
+          "arrive": "",
+          "members": "",
+          "vehicle": "",
+          "equipment": "",
+          "contact": ""
         }
       ]
     },
     {
       "date": "7/12/2569",
-      "savedAt": "2026-12-07T08:51:33.149Z",
+      "savedAt": "2026-12-07T08:59:37.653Z",
       "dateKey": "2026-12-07",
-      "modifiedAt": "2026-12-07T08:51:33.149Z",
+      "modifiedAt": "2026-12-07T08:59:37.653Z",
       "teams": [
         {
           "id": 1,
@@ -11959,5 +11961,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-07T08:51:33.149Z"
+  "lastUpdated": "2026-12-07T08:59:37.653Z"
 }
