@@ -5,7 +5,7 @@
       "day_th": "9 ธันวาคม 2569",
       "dateKey": "2026-12-09",
       "savedAt": "2026-12-09T00:00:00.000Z",
-      "modifiedAt": "2026-12-08T09:34:41.946Z",
+      "modifiedAt": "2026-12-08T09:36:23.925Z",
       "teams": [
         {
           "id": 1,
@@ -44,7 +44,7 @@
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TOFF-12 New",
           "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
-          "detail": "Machine flange facing RF flange 1/2\"-6\"\nบอยเข้าสมทบหลังจากส่ง Blind SCC 303"
+          "detail": "Machine flange facing RF flange 1/2\"-6\" ไปกับทีมเป้\nบอยเข้าสมทบหลังจากส่ง Blind SCC 303"
         },
         {
           "id": 4,
@@ -140,9 +140,9 @@
     },
     {
       "date": "8/12/2569",
-      "savedAt": "2026-12-08T09:35:06.081Z",
+      "savedAt": "2026-12-08T09:36:23.932Z",
       "dateKey": "2026-12-08",
-      "modifiedAt": "2026-12-08T09:35:06.081Z",
+      "modifiedAt": "2026-12-08T09:36:23.932Z",
       "teams": [
         {
           "id": 1,
@@ -11968,5 +11968,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-08T09:35:06.081Z"
+  "lastUpdated": "2026-12-08T09:36:23.932Z"
 }
