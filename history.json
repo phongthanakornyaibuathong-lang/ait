@@ -5,7 +5,7 @@
       "day_th": "9 ธันวาคม 2569",
       "dateKey": "2026-12-09",
       "savedAt": "2026-12-09T00:00:00.000Z",
-      "modifiedAt": "2026-12-08T09:30:30.614Z",
+      "modifiedAt": "2026-12-08T09:34:41.946Z",
       "teams": [
         {
           "id": 1,
@@ -113,15 +113,16 @@
         },
         {
           "id": 9,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
+          "jobType": "BOLT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No, JB260374 ",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "นัฐ, แชมป์, ป๋อ",
+          "vehicle": "ผบ 6279 (แครี่บอย)",
+          "equipment": "็Hand torque 400 / 800 Nm. ",
+          "contact": "ติดต่อช่าง หนุ่ม อนุชิต 095-2874798",
+          "detail": "Torque bolt Flange 4\"300# Stud 3/4\" x 8 Sets A/F 32 mm. = 20 Flange\nTorque Value 326 Nm.  Hand torque"
         },
         {
           "id": 10,
@@ -139,9 +140,9 @@
     },
     {
       "date": "8/12/2569",
-      "savedAt": "2026-12-08T09:30:31.547Z",
+      "savedAt": "2026-12-08T09:34:41.953Z",
       "dateKey": "2026-12-08",
-      "modifiedAt": "2026-12-08T09:30:31.547Z",
+      "modifiedAt": "2026-12-08T09:34:41.953Z",
       "teams": [
         {
           "id": 1,
@@ -11967,5 +11968,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-08T09:30:31.547Z"
+  "lastUpdated": "2026-12-08T09:34:41.953Z"
 }
