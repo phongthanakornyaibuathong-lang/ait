@@ -5,7 +5,7 @@
       "day_th": "14 ธันวาคม 2569",
       "dateKey": "2026-12-14",
       "savedAt": "2026-12-14T00:00:00.000Z",
-      "modifiedAt": "2026-12-13T11:06:01.784Z",
+      "modifiedAt": "2026-12-13T11:08:07.212Z",
       "teams": [
         {
           "id": 1,
@@ -63,7 +63,7 @@
           "id": 5,
           "jobType": "FLANGE",
           "site": "UCS ศรีราชา (Thaioil CFP site)",
-          "jobNo": "Job No. JB260376 Team 1.",
+          "jobNo": "Job No. JB260376 Team 2.",
           "depart": "06:00",
           "arrive": "07:30",
           "members": "คิง, ดำ, คิว",
@@ -82,7 +82,8 @@
           "members": "บอย, ปาย, แชมป์",
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TTFF-24 (New)",
-          "contact": "ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014"
+          "contact": "ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014",
+          "detail": "Machine flange facing RF flange 14\""
         },
         {
           "id": 7,
@@ -11975,5 +11976,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-13T11:06:01.789Z"
+  "lastUpdated": "2026-12-13T11:08:07.217Z"
 }
