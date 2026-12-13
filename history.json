@@ -5,15 +5,15 @@
       "day_th": "14 ธันวาคม 2569",
       "dateKey": "2026-12-14",
       "savedAt": "2026-12-14T00:00:00.000Z",
-      "modifiedAt": "2026-12-13T10:51:58.491Z",
+      "modifiedAt": "2026-12-13T10:56:09.420Z",
       "teams": [
         {
           "id": 1,
           "jobType": "OTHER",
           "site": "SCC ศรีราชา (Thai oil CFP Site)",
           "jobNo": "Job No, JB260365",
-          "depart": "06:30",
-          "arrive": "08:00",
+          "depart": "05:30",
+          "arrive": "06:30",
           "members": "ทัช, บิ๊ก, โอม",
           "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "-",
@@ -74,15 +74,15 @@
         },
         {
           "id": 6,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
+          "jobType": "FLANGE",
+          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobNo": "Job No. JB260377",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "บอย, ปาย, แชมป์",
+          "vehicle": "ผบ 6278 (แครี่บอย)",
+          "equipment": "TTFF-24 (New)",
+          "contact": "ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014"
         },
         {
           "id": 7,
@@ -11973,5 +11973,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-13T10:51:59.210Z"
+  "lastUpdated": "2026-12-13T10:56:09.427Z"
 }
