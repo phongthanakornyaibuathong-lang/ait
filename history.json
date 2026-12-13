@@ -5,7 +5,7 @@
       "day_th": "14 ธันวาคม 2569",
       "dateKey": "2026-12-14",
       "savedAt": "2026-12-14T00:00:00.000Z",
-      "modifiedAt": "2026-12-13T10:45:36.863Z",
+      "modifiedAt": "2026-12-13T10:48:33.544Z",
       "teams": [
         {
           "id": 1,
@@ -15,33 +15,36 @@
           "depart": "06:30",
           "arrive": "08:00",
           "members": "ทัช, บิ๊ก, โอม",
-          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "-",
-          "contact": "ช่าง มีน 095-8895865"
+          "contact": "ช่าง มีน 095-8895865",
+          "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
         },
         {
           "id": 2,
           "jobType": "FLANGE",
           "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260370 Team 1.",
+          "jobNo": "Job No, JB260375 Team 1.",
           "depart": "06:00",
           "arrive": "07:00",
           "members": "เป้, บีม, อองรี",
           "vehicle": "ผบ 6278 (แครี่บอย)",
-          "equipment": "TTFF 24",
-          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+          "equipment": "TTFF 24, TTFF 40",
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "Machine flange facing RF flange 12\" 18\""
         },
         {
           "id": 3,
           "jobType": "FLANGE",
           "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260370 Team 2.",
+          "jobNo": "Job No, JB260375 Team 2.",
           "depart": "06:00",
           "arrive": "07:00",
           "members": "อั๋น, โอ๊ด, ปลาย",
-          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "TOFF-12 New",
-          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "Machine flange facing RF flange 1/2\"- 6\""
         },
         {
           "id": 4,
@@ -11968,5 +11971,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-13T10:45:36.878Z"
+  "lastUpdated": "2026-12-13T10:48:33.558Z"
 }
