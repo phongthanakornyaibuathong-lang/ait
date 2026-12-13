@@ -5,7 +5,7 @@
       "day_th": "14 ธันวาคม 2569",
       "dateKey": "2026-12-14",
       "savedAt": "2026-12-14T00:00:00.000Z",
-      "modifiedAt": "2026-12-13T10:48:33.544Z",
+      "modifiedAt": "2026-12-13T10:51:58.491Z",
       "teams": [
         {
           "id": 1,
@@ -49,26 +49,28 @@
         {
           "id": 4,
           "jobType": "FLANGE",
-          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-          "jobNo": "Job No. JB260373",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "บอย, ทาม, ป๋อ",
-          "vehicle": "ผบ 6279 (แครี่บอย)",
-          "equipment": "TTFF-24 ",
-          "contact": " ช่าง โด่ง  094-7467526"
+          "site": "UCS ศรีราชา (Thaioil CFP site)",
+          "jobNo": "Job No. JB260376 Team 1.",
+          "depart": "06:00",
+          "arrive": "07:30",
+          "members": "ทาม, ฟีล์ม, ป๊อก",
+          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TTFF-12",
+          "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422",
+          "detail": "Machine flange facing RF flange 2\" = 5 fl., 4\"= 16 fl."
         },
         {
           "id": 5,
           "jobType": "FLANGE",
           "site": "UCS ศรีราชา (Thaioil CFP site)",
-          "jobNo": "Job No, JB260369 ",
+          "jobNo": "Job No. JB260376 Team 1.",
           "depart": "06:00",
           "arrive": "07:30",
           "members": "คิง, ดำ, คิว",
           "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
           "equipment": "TOFF-12",
-          "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422"
+          "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422",
+          "detail": "Machine flange facing RF flange 2\" = 5 fl., 4\"= 16 fl."
         },
         {
           "id": 6,
@@ -11971,5 +11973,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-13T10:48:33.558Z"
+  "lastUpdated": "2026-12-13T10:51:58.501Z"
 }
