@@ -5,7 +5,7 @@
       "day_th": "16 ธันวาคม 2569",
       "dateKey": "2026-12-16",
       "savedAt": "2026-12-16T00:00:00.000Z",
-      "modifiedAt": "2026-12-15T10:27:19.273Z",
+      "modifiedAt": "2026-12-15T10:30:04.429Z",
       "teams": [
         {
           "id": 1,
@@ -93,7 +93,7 @@
           "depart": "06:30",
           "arrive": "08:00",
           "members": "นัฐ, ทาม, ป๋อ",
-          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
           "equipment": "Tension 2\" Pump Ele.",
           "contact": "ติดต่อช่าง หนุ่ม อนุชิต 095-2874798",
           "detail": "Bolt Tension Flange 36\" 300# Stud 2\"x 32 Ea. A/F 80 mm. = 8 Flange"
@@ -106,7 +106,7 @@
           "depart": "07:00",
           "arrive": "08:00",
           "members": "แชมป์, ปลาย, เอิร์ก",
-          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "Hydraulic torque A/F 41-80 mm.",
           "contact": "ติดต่อช่าง บวร  089-4305625",
           "detail": "Torqur Bolt Flange 6\"-36\" งาน TA"
@@ -140,9 +140,9 @@
     },
     {
       "date": "15/12/2569",
-      "savedAt": "2026-12-15T10:27:20.721Z",
+      "savedAt": "2026-12-15T10:30:04.435Z",
       "dateKey": "2026-12-15",
-      "modifiedAt": "2026-12-15T10:27:20.721Z",
+      "modifiedAt": "2026-12-15T10:30:04.435Z",
       "teams": [
         {
           "id": 1,
@@ -11977,5 +11977,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-15T10:27:20.721Z"
+  "lastUpdated": "2026-12-15T10:30:04.435Z"
 }
