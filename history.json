@@ -5,7 +5,7 @@
       "day_th": "16 ธันวาคม 2569",
       "dateKey": "2026-12-16",
       "savedAt": "2026-12-16T00:00:00.000Z",
-      "modifiedAt": "2026-12-15T10:21:06.053Z",
+      "modifiedAt": "2026-12-15T10:27:19.273Z",
       "teams": [
         {
           "id": 1,
@@ -113,15 +113,16 @@
         },
         {
           "id": 9,
-          "jobType": "BOLT",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
+          "jobType": "TRAINING",
+          "site": "AITs work shop ระยอง",
+          "jobNo": "Job No, JB260379 ",
+          "depart": "08:00",
           "arrive": "",
-          "members": "",
+          "members": "กรานต์, นาย",
           "vehicle": "",
           "equipment": "",
-          "contact": ""
+          "contact": "-",
+          "detail": "พี่ต้อม \nTraining ECITB ลูกค้า IRPC"
         },
         {
           "id": 10,
@@ -139,9 +140,9 @@
     },
     {
       "date": "15/12/2569",
-      "savedAt": "2026-12-15T10:21:06.916Z",
+      "savedAt": "2026-12-15T10:27:19.280Z",
       "dateKey": "2026-12-15",
-      "modifiedAt": "2026-12-15T10:21:06.916Z",
+      "modifiedAt": "2026-12-15T10:27:19.280Z",
       "teams": [
         {
           "id": 1,
@@ -11976,5 +11977,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-15T10:21:06.916Z"
+  "lastUpdated": "2026-12-15T10:27:19.280Z"
 }
