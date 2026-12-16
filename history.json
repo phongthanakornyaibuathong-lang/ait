@@ -5,7 +5,7 @@
       "day_th": "17 ธันวาคม 2569",
       "dateKey": "2026-12-17",
       "savedAt": "2026-12-17T00:00:00.000Z",
-      "modifiedAt": "2026-12-16T10:35:14.122Z",
+      "modifiedAt": "2026-12-16T10:43:00.462Z",
       "teams": [
         {
           "id": 1,
@@ -40,22 +40,24 @@
           "jobNo": "Job No, JB260375 Team 2.",
           "depart": "06:00",
           "arrive": "07:00",
-          "members": "อั๋น, โอ๊ด",
+          "members": "อั๋น, โอ๊ด, ปลาย",
           "vehicle": "ผบ 6279 (แครี่บอย)",
-          "equipment": "TOFF-12 New",
-          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+          "equipment": "TOFF-12 ",
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "Machine flange facing RF flange 1/2\"-6\""
         },
         {
           "id": 4,
           "jobType": "FLANGE",
-          "site": "UCS ศรีราชา (Thaioil CFP site)",
-          "jobNo": "Job No. JB260376 Team 1.",
-          "depart": "06:00",
-          "arrive": "07:30",
-          "members": "บอย, ปาย",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260381",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "บอย, ปาย, แชมป์",
           "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
           "equipment": "TTFF-24",
-          "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422"
+          "contact": " ติดต่อช่าง โด่ง  094-7467526",
+          "detail": "Machine flange facing RTJ flange 10\"x2500# = 3 flange"
         },
         {
           "id": 5,
@@ -133,9 +135,9 @@
     },
     {
       "date": "16/12/2569",
-      "savedAt": "2026-12-16T10:35:15.203Z",
+      "savedAt": "2026-12-16T10:43:00.485Z",
       "dateKey": "2026-12-16",
-      "modifiedAt": "2026-12-16T10:35:15.203Z",
+      "modifiedAt": "2026-12-16T10:43:00.485Z",
       "teams": [
         {
           "id": 1,
@@ -11972,5 +11974,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-16T10:35:15.203Z"
+  "lastUpdated": "2026-12-16T10:43:00.485Z"
 }
