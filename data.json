@@ -7,11 +7,11 @@
       "jobNo": "Job No, JB260365",
       "depart": "06:30",
       "arrive": "08:00",
-      "members": "ทัช, โอม",
+      "members": "ทัช, บิ๊ก, โอม",
       "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
       "equipment": "-",
       "contact": "ช่าง มีน 095-8895865",
-      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
+      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky\nโอม ตรวจสภาพ รถ 2 ฒษ 2857 Area 17 08:00 น."
     },
     {
       "id": 2,
@@ -22,7 +22,7 @@
       "arrive": "07:00",
       "members": "เป้, บีม, อองรี",
       "vehicle": "ผบ 6278 (แครี่บอย)",
-      "equipment": "TTFF 24, TTFF 40",
+      "equipment": "TTFF 40",
       "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
       "detail": "Machine flange facing RF flange 28\""
     },
@@ -33,50 +33,50 @@
       "jobNo": "Job No, JB260375 Team 2.",
       "depart": "06:00",
       "arrive": "07:00",
-      "members": "อั๋น, โอ๊ด",
+      "members": "อั๋น, โอ๊ด, ปลาย",
       "vehicle": "ผบ 6279 (แครี่บอย)",
-      "equipment": "TOFF-12 New",
+      "equipment": "TOFF-12 ",
       "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
       "detail": "Machine flange facing RF flange 1/2\"-6\""
     },
     {
       "id": 4,
       "jobType": "FLANGE",
-      "site": "UCS ศรีราชา (Thaioil CFP site)",
-      "jobNo": "Job No. JB260376 Team 1.",
-      "depart": "06:00",
-      "arrive": "07:30",
-      "members": "บอย, ปาย",
+      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+      "jobNo": "Job No. JB260381",
+      "depart": "06:30",
+      "arrive": "08:00",
+      "members": "บอย, ปาย, แชมป์",
       "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
       "equipment": "TTFF-24",
-      "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422",
-      "detail": "Machine flange facing RF flange 8\"-10\""
+      "contact": " ติดต่อช่าง โด่ง  094-7467526",
+      "detail": "Machine flange facing RTJ flange 10\"x2500# = 3 flange"
     },
     {
       "id": 5,
       "jobType": "FLANGE",
       "site": "UCS ศรีราชา (Thaioil CFP site)",
-      "jobNo": "Job No. JB260376 Team 2.",
+      "jobNo": "Job No. JB260376 ",
       "depart": "06:00",
       "arrive": "07:30",
       "members": "คิง, ดำ, คิว",
-      "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-      "equipment": "TOFF-12",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+      "equipment": "TTFF-24 ",
       "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422",
-      "detail": "Machine flange facing RF flange 1/2\"-6\" "
+      "detail": "Machine flange facing RF flange 10\" = 4 fl.\nคิว ตรวจสภาพ รถ 2 ฒษ 2857 Area 17 08:00 น."
     },
     {
       "id": 6,
       "jobType": "FLANGE",
       "site": "SCC ศรีราชา (Thaioil CFP Site)",
-      "jobNo": "Job No. JB260377",
+      "jobNo": "Job No, JB260375 Team 3.",
       "depart": "06:00",
       "arrive": "07:00",
       "members": "ฟีล์ม, ป๊อก",
       "vehicle": "ผบ 6279 (แครี่บอย)",
       "equipment": "TOFF-12",
-      "contact": "ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014",
-      "detail": "Machine flange facing RF flange 2\""
+      "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+      "detail": "Machine flange facing RF flange 1/2\"-6\""
     },
     {
       "id": 7,
@@ -87,22 +87,21 @@
       "arrive": "08:00",
       "members": "นัฐ, ทาม, ป๋อ",
       "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
-      "equipment": "Tension 2\" Pump Ele.",
+      "equipment": "Tension 2\"",
       "contact": "ติดต่อช่าง หนุ่ม อนุชิต 095-2874798",
       "detail": "Bolt Tension Flange 36\" 300# Stud 2\"x 32 Ea. A/F 80 mm. = 8 Flange"
     },
     {
       "id": 8,
-      "jobType": "BOLT",
-      "site": "SCG / MOC TA",
-      "jobNo": "Job No, JB260379 ",
-      "depart": "07:00",
-      "arrive": "08:00",
-      "members": "แชมป์, ปลาย, เอิร์ก",
-      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
-      "equipment": "Hydraulic torque A/F 41-80 mm.",
-      "contact": "ติดต่อช่าง บวร  089-4305625",
-      "detail": "Torqur Bolt Flange 6\"-36\" งาน TA"
+      "jobType": "STANDBY",
+      "site": "",
+      "jobNo": "",
+      "depart": "",
+      "arrive": "",
+      "members": "",
+      "vehicle": "",
+      "equipment": "",
+      "contact": ""
     },
     {
       "id": 9,
@@ -114,8 +113,7 @@
       "members": "กรานต์, นาย",
       "vehicle": "",
       "equipment": "",
-      "contact": "-",
-      "detail": "พี่ต้อม \nTraining ECITB ลูกค้า IRPC"
+      "contact": "-"
     },
     {
       "id": 10,
@@ -130,7 +128,7 @@
       "contact": ""
     }
   ],
-  "lastUpdated": "2026-12-16T10:49:59.262Z",
+  "lastUpdated": "2026-12-17T10:31:30.535Z",
   "updatedBy": "Nine",
-  "date": "16/12/2569"
+  "date": "17/12/2569"
 }
