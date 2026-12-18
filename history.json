@@ -1,11 +1,139 @@
 {
   "history": [
     {
-      "date": "18 ธันวาคม 2569",
-      "day_th": "18 ธันวาคม 2569",
+      "date": "19 ธันวาคม 2569",
+      "day_th": "19 ธันวาคม 2569",
+      "dateKey": "2026-12-19",
+      "savedAt": "2026-12-19T00:00:00.000Z",
+      "modifiedAt": "2026-12-18T10:14:46.166Z",
+      "teams": [
+        {
+          "id": 1,
+          "jobType": "OTHER",
+          "site": "SCC ศรีราชา (Thai oil CFP Site)",
+          "jobNo": "Job No, JB260365",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "ทัช, บิ๊ก, โอม",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "equipment": "-",
+          "contact": "ช่าง มีน 095-8895865"
+        },
+        {
+          "id": 2,
+          "jobType": "ROBOT",
+          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobNo": "Job No, JB260382",
+          "depart": "07:30",
+          "arrive": "09:00",
+          "members": "เอิร์ก, ป๋อ",
+          "vehicle": "ผบ 6279 (แครี่บอย)",
+          "equipment": "TTFF 40",
+          "contact": "ติดต่อ คุณ ติ๊ก  064-6199963"
+        },
+        {
+          "id": 3,
+          "jobType": "FLANGE",
+          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobNo": "Job No, JB260375 Team 1.",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "อั๋น, โอ๊ด, ปลาย",
+          "vehicle": "ผบ 6278 (แครี่บอย)",
+          "equipment": "TOFF-12 ",
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+        },
+        {
+          "id": 4,
+          "jobType": "FLANGE",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260381",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "บอย, ปาย",
+          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TTFF-24",
+          "contact": " ติดต่อช่าง โด่ง  094-7467526"
+        },
+        {
+          "id": 5,
+          "jobType": "FLANGE",
+          "site": "UCS ศรีราชา (Thaioil CFP site)",
+          "jobNo": "Job No. JB260376 ",
+          "depart": "06:00",
+          "arrive": "07:30",
+          "members": "คิง, ดำ, คิว",
+          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TTFF-24 ",
+          "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422"
+        },
+        {
+          "id": 6,
+          "jobType": "FLANGE",
+          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobNo": "Job No, JB260375 Team 2.",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "ฟีล์ม, ป๊อก",
+          "vehicle": "ผบ 6278 (แครี่บอย)",
+          "equipment": "TOFF-12",
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+        },
+        {
+          "id": 7,
+          "jobType": "BOLT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No, JB260378  ",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "นัฐ, ทาม, แชมป์, อองรี",
+          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+          "equipment": "Tension 2\"",
+          "contact": "ติดต่อช่าง หนุ่ม อนุชิต 095-2874798"
+        },
+        {
+          "id": 8,
+          "jobType": "OTHER",
+          "site": "ศูนย์โตโยต้า โขดหิน",
+          "jobNo": "",
+          "depart": "08:30",
+          "arrive": "09:00",
+          "members": "รถ",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "",
+          "contact": ""
+        },
+        {
+          "id": 9,
+          "jobType": "TRAINING",
+          "site": "AITs work shop ระยอง",
+          "jobNo": "Job No, JB260379 ",
+          "depart": "08:30",
+          "arrive": "",
+          "members": "นาย, เป้, บีม",
+          "vehicle": "",
+          "equipment": "",
+          "contact": "-"
+        },
+        {
+          "id": 10,
+          "jobType": "STANDBY",
+          "site": "",
+          "jobNo": "",
+          "depart": "",
+          "arrive": "",
+          "members": "",
+          "vehicle": "",
+          "equipment": "",
+          "contact": ""
+        }
+      ]
+    },
+    {
+      "date": "18/12/2569",
+      "savedAt": "2026-12-18T10:14:46.215Z",
       "dateKey": "2026-12-18",
-      "savedAt": "2026-12-18T00:00:00.000Z",
-      "modifiedAt": "2026-12-17T11:00:49.614Z",
+      "modifiedAt": "2026-12-18T10:14:46.215Z",
       "teams": [
         {
           "id": 1,
@@ -11853,136 +11981,7 @@
           "contact": ""
         }
       ]
-    },
-    {
-      "date": "6 กันยายน 2569",
-      "day_th": "6 กันยายน 2569",
-      "dateKey": "2026-09-06",
-      "savedAt": "2026-09-06T00:00:00.000Z",
-      "modifiedAt": "2026-08-28T10:20:18.476Z",
-      "teams": [
-        {
-          "id": 1,
-          "jobType": "STANDBY",
-          "site": "INSEE/ Offshore",
-          "jobNo": "Job No JB260187",
-          "depart": "",
-          "arrive": "",
-          "members": "ทาม",
-          "vehicle": "",
-          "equipment": "Hydraulic torque",
-          "contact": "ช่าง พรเทพ ตือ INSEE 065-9494555"
-        },
-        {
-          "id": 2,
-          "jobType": "STANDBY",
-          "site": "อาซาฮี เทค อลูมิเนียม",
-          "jobNo": "Job No JB260182 ",
-          "depart": "07:30",
-          "arrive": "08:00",
-          "members": "นาย, ป๋อ, เอิร์ก",
-          "vehicle": "ผบ 6278 (แครี่บอย)",
-          "equipment": "Robot tool",
-          "contact": "K’ Natee  06-57300978"
-        },
-        {
-          "id": 3,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 4,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 5,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 6,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 7,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 8,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 9,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 10,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": " ",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-17T11:00:50.507Z"
+  "lastUpdated": "2026-12-18T10:14:46.215Z"
 }
