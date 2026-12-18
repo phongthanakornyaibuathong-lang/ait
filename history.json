@@ -5,7 +5,7 @@
       "day_th": "19 ธันวาคม 2569",
       "dateKey": "2026-12-19",
       "savedAt": "2026-12-19T00:00:00.000Z",
-      "modifiedAt": "2026-12-18T10:46:29.622Z",
+      "modifiedAt": "2026-12-18T10:51:01.191Z",
       "teams": [
         {
           "id": 1,
@@ -48,15 +48,16 @@
         },
         {
           "id": 4,
-          "jobType": "FLANGE",
-          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-          "jobNo": "Job No. JB260381",
-          "depart": "06:30",
+          "jobType": "COLD_CUT",
+          "site": "KSC ",
+          "jobNo": "Job No, JB260385",
+          "depart": "07:00",
           "arrive": "08:00",
-          "members": "บอย, ปาย",
-          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-          "equipment": "TTFF-24",
-          "contact": " ติดต่อช่าง โด่ง  094-7467526"
+          "members": "บอย, ปาย, เอิร์ก",
+          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TSF 18",
+          "contact": " ติดต่อ คุณ เปรม นัฐวัฒ 097-892-2899",
+          "detail": "Bevel pipe SMLS 14\" x sch 160 x L 6 m A376 TP321 x 2 PCs = 4 joint"
         },
         {
           "id": 5,
@@ -65,22 +66,24 @@
           "jobNo": "Job No. JB260376 ",
           "depart": "06:00",
           "arrive": "07:30",
-          "members": "คิง, ดำ, คิว",
+          "members": "คิง, ดำ, ทาม",
           "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-          "equipment": "TTFF-24 ",
-          "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422"
+          "equipment": "TTFF-24 /TOFF 12",
+          "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422",
+          "detail": "Machine flange facing RF flange 10\" ,2\""
         },
         {
           "id": 6,
           "jobType": "FLANGE",
           "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260375 Team 2.",
+          "jobNo": "Job No, JB260377",
           "depart": "06:00",
           "arrive": "07:00",
-          "members": "ฟีล์ม, ป๊อก",
+          "members": "ฟีล์ม, ป๊อก, บีม",
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TOFF-12",
-          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+          "contact": " ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014",
+          "detail": "Machine flange facing RF flange 2\""
         },
         {
           "id": 7,
@@ -134,9 +137,9 @@
     },
     {
       "date": "18/12/2569",
-      "savedAt": "2026-12-18T10:46:30.271Z",
+      "savedAt": "2026-12-18T10:51:03.649Z",
       "dateKey": "2026-12-18",
-      "modifiedAt": "2026-12-18T10:46:30.271Z",
+      "modifiedAt": "2026-12-18T10:51:03.649Z",
       "teams": [
         {
           "id": 1,
@@ -11986,5 +11989,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-18T10:46:30.271Z"
+  "lastUpdated": "2026-12-18T10:51:03.649Z"
 }
