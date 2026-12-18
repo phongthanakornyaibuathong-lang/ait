@@ -5,7 +5,7 @@
       "day_th": "19 ธันวาคม 2569",
       "dateKey": "2026-12-19",
       "savedAt": "2026-12-19T00:00:00.000Z",
-      "modifiedAt": "2026-12-18T10:14:46.166Z",
+      "modifiedAt": "2026-12-18T10:18:21.570Z",
       "teams": [
         {
           "id": 1,
@@ -17,31 +17,34 @@
           "members": "ทัช, บิ๊ก, โอม",
           "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "-",
-          "contact": "ช่าง มีน 095-8895865"
+          "contact": "ช่าง มีน 095-8895865",
+          "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
         },
         {
           "id": 2,
-          "jobType": "ROBOT",
-          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobType": "BOLT",
+          "site": "SCC (Thaioil (CFP) Site) / Brown field ",
           "jobNo": "Job No, JB260382",
-          "depart": "07:30",
-          "arrive": "09:00",
-          "members": "เอิร์ก, ป๋อ",
-          "vehicle": "ผบ 6279 (แครี่บอย)",
-          "equipment": "TTFF 40",
-          "contact": "ติดต่อ คุณ ติ๊ก  064-6199963"
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "เป้, แชมป์, ป๋อ",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "Hydraulic torque Ele.",
+          "contact": "  ติดต่อช่าง ต้น 088-5477518",
+          "detail": "Torque Bolt Flange 8\" 600# Stud 1-1/8\"x 12 Ea. A/F 46 mm. = 4 Flange\nTorque 1100 Nm. เจอที่ ออฟฟิศ SCC 08:00น."
         },
         {
           "id": 3,
           "jobType": "FLANGE",
           "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260375 Team 1.",
+          "jobNo": "Job No, JB260375 ",
           "depart": "06:00",
           "arrive": "07:00",
           "members": "อั๋น, โอ๊ด, ปลาย",
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TOFF-12 ",
-          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "Machine flange facing RF flange 1/2\"-6\""
         },
         {
           "id": 4,
@@ -131,9 +134,9 @@
     },
     {
       "date": "18/12/2569",
-      "savedAt": "2026-12-18T10:14:46.215Z",
+      "savedAt": "2026-12-18T10:18:21.587Z",
       "dateKey": "2026-12-18",
-      "modifiedAt": "2026-12-18T10:14:46.215Z",
+      "modifiedAt": "2026-12-18T10:18:21.587Z",
       "teams": [
         {
           "id": 1,
@@ -11983,5 +11986,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-18T10:14:46.215Z"
+  "lastUpdated": "2026-12-18T10:18:21.587Z"
 }
