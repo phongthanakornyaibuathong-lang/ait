@@ -11,30 +11,30 @@
       "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
       "equipment": "-",
       "contact": "ช่าง มีน 095-8895865",
-      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky\nโอม ตรวจสภาพ รถ 2 ฒษ 2857 Area 17 08:00 น."
+      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
     },
     {
       "id": 2,
-      "jobType": "FLANGE",
+      "jobType": "ROBOT",
       "site": "SCC ศรีราชา (Thaioil CFP Site)",
-      "jobNo": "Job No, JB260375 Team 1.",
-      "depart": "06:00",
-      "arrive": "07:00",
-      "members": "เป้, บีม, อองรี",
-      "vehicle": "ผบ 6278 (แครี่บอย)",
+      "jobNo": "Job No, JB260382",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "members": "เอิร์ก, ป๋อ",
+      "vehicle": "ผบ 6279 (แครี่บอย)",
       "equipment": "TTFF 40",
-      "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
-      "detail": "Machine flange facing RF flange 28\""
+      "contact": "ติดต่อ คุณ ติ๊ก  064-6199963",
+      "detail": "ผรม. 1 คน \nปลี่ยน Shaft แกน 2 "
     },
     {
       "id": 3,
       "jobType": "FLANGE",
       "site": "SCC ศรีราชา (Thaioil CFP Site)",
-      "jobNo": "Job No, JB260375 Team 2.",
+      "jobNo": "Job No, JB260375 Team 1.",
       "depart": "06:00",
       "arrive": "07:00",
       "members": "อั๋น, โอ๊ด, ปลาย",
-      "vehicle": "ผบ 6279 (แครี่บอย)",
+      "vehicle": "ผบ 6278 (แครี่บอย)",
       "equipment": "TOFF-12 ",
       "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
       "detail": "Machine flange facing RF flange 1/2\"-6\""
@@ -46,11 +46,11 @@
       "jobNo": "Job No. JB260381",
       "depart": "06:30",
       "arrive": "08:00",
-      "members": "บอย, ปาย, แชมป์",
+      "members": "บอย, ปาย",
       "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
       "equipment": "TTFF-24",
       "contact": " ติดต่อช่าง โด่ง  094-7467526",
-      "detail": "Machine flange facing RTJ flange 10\"x2500# = 3 flange"
+      "detail": "Machine flange facing RTJ flange 10\"x2500# = 2 flange"
     },
     {
       "id": 5,
@@ -60,20 +60,20 @@
       "depart": "06:00",
       "arrive": "07:30",
       "members": "คิง, ดำ, คิว",
-      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+      "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
       "equipment": "TTFF-24 ",
       "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422",
-      "detail": "Machine flange facing RF flange 10\" = 4 fl.\nคิว ตรวจสภาพ รถ 2 ฒษ 2857 Area 17 08:00 น."
+      "detail": "Machine flange facing RF flange 10\" = 4 fl.\nไปกับทีมบอย"
     },
     {
       "id": 6,
       "jobType": "FLANGE",
       "site": "SCC ศรีราชา (Thaioil CFP Site)",
-      "jobNo": "Job No, JB260375 Team 3.",
+      "jobNo": "Job No, JB260375 Team 2.",
       "depart": "06:00",
       "arrive": "07:00",
       "members": "ฟีล์ม, ป๊อก",
-      "vehicle": "ผบ 6279 (แครี่บอย)",
+      "vehicle": "ผบ 6278 (แครี่บอย)",
       "equipment": "TOFF-12",
       "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
       "detail": "Machine flange facing RF flange 1/2\"-6\""
@@ -85,7 +85,7 @@
       "jobNo": "Job No, JB260378  ",
       "depart": "06:30",
       "arrive": "08:00",
-      "members": "นัฐ, ทาม, ป๋อ",
+      "members": "นัฐ, ทาม, แชมป์, อองรี",
       "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
       "equipment": "Tension 2\"",
       "contact": "ติดต่อช่าง หนุ่ม อนุชิต 095-2874798",
@@ -93,24 +93,25 @@
     },
     {
       "id": 8,
-      "jobType": "STANDBY",
-      "site": "",
+      "jobType": "OTHER",
+      "site": "ศูนย์โตโยต้า โขดหิน",
       "jobNo": "",
-      "depart": "",
-      "arrive": "",
-      "members": "",
-      "vehicle": "",
+      "depart": "08:30",
+      "arrive": "09:00",
+      "members": "รถ",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "",
-      "contact": ""
+      "contact": "",
+      "detail": "นำรถเข้าศูนย์เช็คระยะ"
     },
     {
       "id": 9,
       "jobType": "TRAINING",
       "site": "AITs work shop ระยอง",
       "jobNo": "Job No, JB260379 ",
-      "depart": "08:00",
+      "depart": "08:30",
       "arrive": "",
-      "members": "กรานต์, นาย",
+      "members": "นาย, เป้, บีม",
       "vehicle": "",
       "equipment": "",
       "contact": "-"
@@ -128,7 +129,7 @@
       "contact": ""
     }
   ],
-  "lastUpdated": "2026-12-17T11:00:50.507Z",
+  "lastUpdated": "2026-12-18T10:14:46.215Z",
   "updatedBy": "Nine",
-  "date": "17/12/2569"
+  "date": "18/12/2569"
 }
