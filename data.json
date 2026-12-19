@@ -15,22 +15,22 @@
     },
     {
       "id": 2,
-      "jobType": "ROBOT",
-      "site": "SCC ศรีราชา (Thaioil CFP Site)",
+      "jobType": "BOLT",
+      "site": "SCC (Thaioil (CFP) Site) / Brown field ",
       "jobNo": "Job No, JB260382",
-      "depart": "07:30",
-      "arrive": "09:00",
-      "members": "เอิร์ก, ป๋อ",
-      "vehicle": "ผบ 6279 (แครี่บอย)",
-      "equipment": "TTFF 40",
-      "contact": "ติดต่อ คุณ ติ๊ก  064-6199963",
-      "detail": "ผรม. 1 คน \nปลี่ยน Shaft แกน 2 "
+      "depart": "06:30",
+      "arrive": "08:00",
+      "members": "เป้, แชมป์, คิว",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+      "equipment": "Hydraulic torque Ele.",
+      "contact": "  ติดต่อช่าง ต้น 088-5477518",
+      "detail": "Torque Bolt Flange 8\" 600# Stud 1-1/8\"x 12 Ea. A/F 46 mm. = 4 Flange\nTorque 1100 Nm. เจอที่ ออฟฟิศ SCC 08:00น."
     },
     {
       "id": 3,
       "jobType": "FLANGE",
       "site": "SCC ศรีราชา (Thaioil CFP Site)",
-      "jobNo": "Job No, JB260375 Team 1.",
+      "jobNo": "Job No, JB260375 ",
       "depart": "06:00",
       "arrive": "07:00",
       "members": "อั๋น, โอ๊ด, ปลาย",
@@ -41,16 +41,16 @@
     },
     {
       "id": 4,
-      "jobType": "FLANGE",
-      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-      "jobNo": "Job No. JB260381",
-      "depart": "06:30",
+      "jobType": "COLD_CUT",
+      "site": "KSC ",
+      "jobNo": "Job No, JB260385",
+      "depart": "07:00",
       "arrive": "08:00",
-      "members": "บอย, ปาย",
-      "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-      "equipment": "TTFF-24",
-      "contact": " ติดต่อช่าง โด่ง  094-7467526",
-      "detail": "Machine flange facing RTJ flange 10\"x2500# = 2 flange"
+      "members": "บอย, ปาย, เอิร์ก",
+      "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+      "equipment": "TSF 18",
+      "contact": " ติดต่อ คุณ เปรม นัฐวัฒ 097-892-2899",
+      "detail": "Bevel pipe SMLS 14\" x sch 160 x L 6 m A376 TP321 x 2 PCs = 4 joint"
     },
     {
       "id": 5,
@@ -59,37 +59,36 @@
       "jobNo": "Job No. JB260376 ",
       "depart": "06:00",
       "arrive": "07:30",
-      "members": "คิง, ดำ, คิว",
+      "members": "คิง, ดำ, ทาม",
       "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-      "equipment": "TTFF-24 ",
+      "equipment": "TTFF-24 /TOFF 12",
       "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422",
-      "detail": "Machine flange facing RF flange 10\" = 4 fl.\nไปกับทีมบอย"
+      "detail": "Machine flange facing RF flange 10\" ,2\""
     },
     {
       "id": 6,
       "jobType": "FLANGE",
       "site": "SCC ศรีราชา (Thaioil CFP Site)",
-      "jobNo": "Job No, JB260375 Team 2.",
+      "jobNo": "Job No, JB260377",
       "depart": "06:00",
       "arrive": "07:00",
-      "members": "ฟีล์ม, ป๊อก",
+      "members": "ฟีล์ม, ป๊อก, บีม",
       "vehicle": "ผบ 6278 (แครี่บอย)",
       "equipment": "TOFF-12",
-      "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
-      "detail": "Machine flange facing RF flange 1/2\"-6\""
+      "contact": " ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014",
+      "detail": "Machine flange facing RF flange 2\""
     },
     {
       "id": 7,
-      "jobType": "BOLT",
-      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-      "jobNo": "Job No, JB260378  ",
-      "depart": "06:30",
-      "arrive": "08:00",
-      "members": "นัฐ, ทาม, แชมป์, อองรี",
-      "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
-      "equipment": "Tension 2\"",
-      "contact": "ติดต่อช่าง หนุ่ม อนุชิต 095-2874798",
-      "detail": "Bolt Tension Flange 36\" 300# Stud 2\"x 32 Ea. A/F 80 mm. = 8 Flange"
+      "jobType": "STANDBY",
+      "site": "",
+      "jobNo": "",
+      "depart": "",
+      "arrive": "",
+      "members": "",
+      "vehicle": "",
+      "equipment": "",
+      "contact": ""
     },
     {
       "id": 8,
@@ -98,23 +97,23 @@
       "jobNo": "",
       "depart": "08:30",
       "arrive": "09:00",
-      "members": "รถ",
-      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+      "members": "ป๋อ",
+      "vehicle": "ผบ 6279 (แครี่บอย)",
       "equipment": "",
       "contact": "",
-      "detail": "นำรถเข้าศูนย์เช็คระยะ"
+      "detail": "รถเข้า ศูนย์เช็คระยะ"
     },
     {
       "id": 9,
-      "jobType": "TRAINING",
-      "site": "AITs work shop ระยอง",
-      "jobNo": "Job No, JB260379 ",
-      "depart": "08:30",
+      "jobType": "STANDBY",
+      "site": "",
+      "jobNo": "",
+      "depart": "",
       "arrive": "",
-      "members": "นาย, เป้, บีม",
+      "members": "",
       "vehicle": "",
       "equipment": "",
-      "contact": "-"
+      "contact": ""
     },
     {
       "id": 10,
@@ -129,7 +128,7 @@
       "contact": ""
     }
   ],
-  "lastUpdated": "2026-12-18T10:52:54.951Z",
+  "lastUpdated": "2026-12-19T10:13:17.404Z",
   "updatedBy": "Nine",
-  "date": "18/12/2569"
+  "date": "19/12/2569"
 }
