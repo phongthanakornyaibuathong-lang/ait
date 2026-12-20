@@ -2,46 +2,46 @@
   "teams": [
     {
       "id": 1,
-      "jobType": "OTHER",
-      "site": "SCC ศรีราชา (Thai oil CFP Site)",
-      "jobNo": "Job No, JB260365",
-      "depart": "06:30",
-      "arrive": "08:00",
-      "members": "ทัช, บิ๊ก, โอม",
-      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
-      "equipment": "-",
-      "contact": "ช่าง มีน 095-8895865",
-      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
+      "jobType": "FLANGE",
+      "site": "SCC ศรีราชา (Thaioil CFP Site)",
+      "jobNo": "Job No, JB260375 Team 1.",
+      "depart": "06:00",
+      "arrive": "07:00",
+      "members": "คิง, ดำ, ปลาย",
+      "vehicle": "ผบ 6278 (แครี่บอย)",
+      "equipment": "TOFF-12 / TTFF 24",
+      "contact": "ติดต่อช่าง ตาม กษิดิ์เดช 099-0129797",
+      "detail": "Machine flange facing RF flange 6\"-10\""
     },
     {
       "id": 2,
-      "jobType": "BOLT",
-      "site": "SCC (Thaioil (CFP) Site) / Brown field ",
-      "jobNo": "Job No, JB260382",
-      "depart": "06:30",
-      "arrive": "08:00",
-      "members": "เป้, แชมป์, คิว",
-      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+      "jobType": "FLANGE",
+      "site": "SCC ศรีราชา (Thai oil CFP Site)",
+      "jobNo": "Job No, JB260375 Team 2.",
+      "depart": "06:00",
+      "arrive": "07:00",
+      "members": "ฟีล์ม, ป๊อก, บีม",
+      "vehicle": "ผบ 6279 (แครี่บอย)",
       "equipment": "Hydraulic torque Ele.",
-      "contact": "  ติดต่อช่าง ต้น 088-5477518",
-      "detail": "Torque Bolt Flange 8\" 600# Stud 1-1/8\"x 12 Ea. A/F 46 mm. = 4 Flange\nTorque 1100 Nm. เจอที่ ออฟฟิศ SCC 08:00น."
+      "contact": " ติดต่อช่าง ตาม กษิดิ์เดช 099-0129797",
+      "detail": "Machine flange facing RF flange 6\"-10\""
     },
     {
       "id": 3,
-      "jobType": "FLANGE",
+      "jobType": "STANDBY",
       "site": "SCC ศรีราชา (Thaioil CFP Site)",
       "jobNo": "Job No, JB260375 ",
       "depart": "06:00",
       "arrive": "07:00",
-      "members": "อั๋น, โอ๊ด, ปลาย",
+      "members": "คิง, ดำ, ปลาย",
       "vehicle": "ผบ 6278 (แครี่บอย)",
-      "equipment": "TOFF-12 ",
+      "equipment": "TOFF-12 / TTFF 24",
       "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797",
-      "detail": "Machine flange facing RF flange 1/2\"-6\""
+      "detail": "Machine flange facing RF flange 6\"-10\""
     },
     {
       "id": 4,
-      "jobType": "COLD_CUT",
+      "jobType": "STANDBY",
       "site": "KSC ",
       "jobNo": "Job No, JB260385",
       "depart": "07:00",
@@ -49,12 +49,11 @@
       "members": "บอย, ปาย, เอิร์ก",
       "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
       "equipment": "TSF 18",
-      "contact": " ติดต่อ คุณ เปรม นัฐวัฒ 097-892-2899",
-      "detail": "Bevel pipe SMLS 14\" x sch 160 x L 6 m A376 TP321 x 2 PCs = 4 joint"
+      "contact": " ติดต่อ คุณ เปรม นัฐวัฒ 097-892-2899"
     },
     {
       "id": 5,
-      "jobType": "FLANGE",
+      "jobType": "STANDBY",
       "site": "UCS ศรีราชา (Thaioil CFP site)",
       "jobNo": "Job No. JB260376 ",
       "depart": "06:00",
@@ -62,12 +61,11 @@
       "members": "คิง, ดำ, ทาม",
       "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
       "equipment": "TTFF-24 /TOFF 12",
-      "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422",
-      "detail": "Machine flange facing RF flange 10\" ,2\""
+      "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422"
     },
     {
       "id": 6,
-      "jobType": "FLANGE",
+      "jobType": "STANDBY",
       "site": "SCC ศรีราชา (Thaioil CFP Site)",
       "jobNo": "Job No, JB260377",
       "depart": "06:00",
@@ -75,8 +73,7 @@
       "members": "ฟีล์ม, ป๊อก, บีม",
       "vehicle": "ผบ 6278 (แครี่บอย)",
       "equipment": "TOFF-12",
-      "contact": " ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014",
-      "detail": "Machine flange facing RF flange 2\""
+      "contact": " ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014"
     },
     {
       "id": 7,
@@ -92,7 +89,7 @@
     },
     {
       "id": 8,
-      "jobType": "OTHER",
+      "jobType": "STANDBY",
       "site": "ศูนย์โตโยต้า โขดหิน",
       "jobNo": "",
       "depart": "08:30",
@@ -100,8 +97,7 @@
       "members": "ป๋อ",
       "vehicle": "ผบ 6279 (แครี่บอย)",
       "equipment": "",
-      "contact": "",
-      "detail": "รถเข้า ศูนย์เช็คระยะ"
+      "contact": ""
     },
     {
       "id": 9,
@@ -128,7 +124,7 @@
       "contact": ""
     }
   ],
-  "lastUpdated": "2026-12-19T10:20:53.521Z",
+  "lastUpdated": "2026-12-20T10:25:15.809Z",
   "updatedBy": "Nine",
-  "date": "19/12/2569"
+  "date": "20/12/2569"
 }
