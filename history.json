@@ -5,7 +5,7 @@
       "day_th": "21 ธันวาคม 2569",
       "dateKey": "2026-12-21",
       "savedAt": "2026-12-21T00:00:00.000Z",
-      "modifiedAt": "2026-12-19T10:13:23.008Z",
+      "modifiedAt": "2026-12-20T10:25:15.759Z",
       "teams": [
         {
           "id": 1,
@@ -17,31 +17,34 @@
           "members": "ทัช, บิ๊ก, โอม",
           "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "-",
-          "contact": "ช่าง มีน 095-8895865"
+          "contact": "ช่าง มีน 095-8895865",
+          "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
         },
         {
           "id": 2,
-          "jobType": "BOLT",
-          "site": "SCC (Thaioil (CFP) Site) / Brown field ",
-          "jobNo": "Job No, JB260382",
+          "jobType": "FLANGE",
+          "site": "Shino thai  แหลมฉบัง  (yard 32 ไร่)",
+          "jobNo": "Job No, JB260387",
           "depart": "06:30",
           "arrive": "08:00",
-          "members": "เป้, แชมป์, คิว",
-          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
-          "equipment": "Hydraulic torque Ele.",
-          "contact": "  ติดต่อช่าง ต้น 088-5477518"
+          "members": "บอย, บีม, โอ๊ด",
+          "vehicle": "ผบ 6278 (แครี่บอย)",
+          "equipment": "TOFF-12",
+          "contact": "ติดต่อช่าง โด่ง  094-7467526",
+          "detail": "Machine flange facing RF flange 1/2\"- 6\""
         },
         {
           "id": 3,
           "jobType": "FLANGE",
-          "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260375 ",
+          "site": "UCS ศรีราชา (Thai oil CFP site)",
+          "jobNo": "Job No, JB260386 ",
           "depart": "06:00",
-          "arrive": "07:00",
-          "members": "อั๋น, โอ๊ด, ปลาย",
-          "vehicle": "ผบ 6278 (แครี่บอย)",
-          "equipment": "TOFF-12 ",
-          "contact": "ช่าง ตาม กษิดิ์เดช 099-0129797"
+          "arrive": "07:30",
+          "members": "คิง, ทาม, คิว",
+          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TOFF-12 / TTFF 24",
+          "contact": "ติดต่อช่าง สรศักดิ์ แบงค์ 082-0230422",
+          "detail": "Machine flange facing RF flange 6\", 10\" "
         },
         {
           "id": 4,
@@ -130,11 +133,10 @@
       ]
     },
     {
-      "date": "20 ธันวาคม 2569",
-      "day_th": "20 ธันวาคม 2569",
+      "date": "20/12/2569",
+      "savedAt": "2026-12-20T10:25:15.809Z",
       "dateKey": "2026-12-20",
-      "savedAt": "2026-12-20T00:00:00.000Z",
-      "modifiedAt": "2026-12-19T10:20:53.517Z",
+      "modifiedAt": "2026-12-20T10:25:15.809Z",
       "teams": [
         {
           "id": 1,
@@ -11982,5 +11984,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-19T10:20:53.521Z"
+  "lastUpdated": "2026-12-20T10:25:15.809Z"
 }
