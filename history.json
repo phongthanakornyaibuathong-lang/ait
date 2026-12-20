@@ -5,7 +5,7 @@
       "day_th": "21 ธันวาคม 2569",
       "dateKey": "2026-12-21",
       "savedAt": "2026-12-21T00:00:00.000Z",
-      "modifiedAt": "2026-12-20T10:28:31.830Z",
+      "modifiedAt": "2026-12-20T10:34:50.537Z",
       "teams": [
         {
           "id": 1,
@@ -62,26 +62,28 @@
         {
           "id": 5,
           "jobType": "FLANGE",
-          "site": "UCS ศรีราชา (Thaioil CFP site)",
-          "jobNo": "Job No. JB260376 ",
-          "depart": "06:00",
-          "arrive": "07:30",
-          "members": "คิง, ดำ, ทาม",
-          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-          "equipment": "TTFF-24 /TOFF 12",
-          "contact": "ช่าง สรศักดิ์ แบงค์ 082-0230422"
+          "site": "SCC ศรีราชา (Thai oil CFP Site)",
+          "jobNo": "-",
+          "depart": "08:30",
+          "arrive": "09:30",
+          "members": "อั๋น, อองรี, ปลาย, ฟีล์ม, ป๊อก",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "TTFF-24 /TOFF 12 = 3 เครื่ิอง",
+          "contact": " ติดต่อช่าง ตาม กษิดิ์เดช 099-0129797",
+          "detail": "นำเครื่องมือออกจากหน้างาน กลับ Shop AITS TTFF 24 /TOFF 12 = 3 เครื่อง"
         },
         {
           "id": 6,
-          "jobType": "FLANGE",
-          "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260377",
-          "depart": "06:00",
-          "arrive": "07:00",
-          "members": "ฟีล์ม, ป๊อก, บีม",
+          "jobType": "OTHER",
+          "site": "IRPC ระยอง",
+          "jobNo": "",
+          "depart": "07:30",
+          "arrive": "08:00",
+          "members": "กรานต์, นาย",
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TOFF-12",
-          "contact": " ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014"
+          "contact": " ",
+          "detail": "IRPC Turnaround 2028 Contractor Orientation ห้องประชุม 101 อาคาร IRPC Innovation (จ.ระยอง) \nพี่เต้ย ไปด้วย"
         },
         {
           "id": 7,
@@ -135,9 +137,9 @@
     },
     {
       "date": "20/12/2569",
-      "savedAt": "2026-12-20T10:28:32.670Z",
+      "savedAt": "2026-12-20T10:34:50.556Z",
       "dateKey": "2026-12-20",
-      "modifiedAt": "2026-12-20T10:28:32.670Z",
+      "modifiedAt": "2026-12-20T10:34:50.556Z",
       "teams": [
         {
           "id": 1,
@@ -11985,5 +11987,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-20T10:28:32.670Z"
+  "lastUpdated": "2026-12-20T10:34:50.556Z"
 }
