@@ -5,7 +5,7 @@
       "day_th": "21 ธันวาคม 2569",
       "dateKey": "2026-12-21",
       "savedAt": "2026-12-21T00:00:00.000Z",
-      "modifiedAt": "2026-12-20T10:35:23.215Z",
+      "modifiedAt": "2026-12-20T10:36:14.264Z",
       "teams": [
         {
           "id": 1,
@@ -80,8 +80,8 @@
           "depart": "07:30",
           "arrive": "08:00",
           "members": "กรานต์, นาย",
-          "vehicle": "ผบ 6278 (แครี่บอย)",
-          "equipment": "TOFF-12",
+          "vehicle": "งค-1643 (เก๋ง BYD)",
+          "equipment": "-",
           "contact": " ",
           "detail": "IRPC Turnaround 2028 Contractor Orientation ห้องประชุม 101 อาคาร IRPC Innovation (จ.ระยอง) \nพี่เต้ย ไปด้วย"
         },
@@ -137,9 +137,9 @@
     },
     {
       "date": "20/12/2569",
-      "savedAt": "2026-12-20T10:35:23.229Z",
+      "savedAt": "2026-12-20T10:36:14.277Z",
       "dateKey": "2026-12-20",
-      "modifiedAt": "2026-12-20T10:35:23.229Z",
+      "modifiedAt": "2026-12-20T10:36:14.277Z",
       "teams": [
         {
           "id": 1,
@@ -11987,5 +11987,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-20T10:35:23.229Z"
+  "lastUpdated": "2026-12-20T10:36:14.277Z"
 }
