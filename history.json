@@ -5,7 +5,7 @@
       "day_th": "22 ธันวาคม 2569",
       "dateKey": "2026-12-22",
       "savedAt": "2026-12-22T00:00:00.000Z",
-      "modifiedAt": "2026-12-21T11:10:03.275Z",
+      "modifiedAt": "2026-12-21T11:15:43.231Z",
       "teams": [
         {
           "id": 1,
@@ -40,34 +40,37 @@
           "jobNo": "Job No, JB260386 ",
           "depart": "06:00",
           "arrive": "07:30",
-          "members": "คิง, ทาม, คิว",
+          "members": "คิง, คิว, อองรี",
           "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
           "equipment": "TOFF-12 / TTFF 24",
-          "contact": "ติดต่อช่าง สรศักดิ์ แบงค์ 082-0230422"
+          "contact": "ติดต่อช่าง สรศักดิ์ แบงค์ 082-0230422",
+          "detail": "Machine flange facing RF flange 10\" = 1fl."
         },
         {
           "id": 4,
           "jobType": "OTHER",
-          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-          "jobNo": "ศึกษางาน ประกอบ Steam ring",
-          "depart": "11:00",
-          "arrive": "13:00",
-          "members": "ปาย, ดำ",
+          "site": "SCC-ERU-J.303 (Thai oil (CFP) Site )",
+          "jobNo": "Site Survey",
+          "depart": "08:30",
+          "arrive": "10:00",
+          "members": "บอย, ปาย",
           "vehicle": "ผบ 6279 (แครี่บอย)",
           "equipment": "-",
-          "contact": " ติดต่อ ทัช"
+          "contact": " ช่าง  แมน 092-4872719",
+          "detail": "ดูงานคว้านรู Pipe 2\" ผรม. LCN"
         },
         {
           "id": 5,
           "jobType": "FLANGE",
-          "site": "SCC ศรีราชา (Thai oil CFP Site)",
-          "jobNo": "-",
-          "depart": "08:30",
-          "arrive": "09:30",
-          "members": "อั๋น, อองรี, ปลาย, ฟีล์ม, ป๊อก",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260389  ",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "เป้, ปลาย, ป๊อก",
           "vehicle": "ผบ 7869 (แค็บบรรทุก)",
-          "equipment": "TTFF-24 /TOFF 12 = 3 เครื่ิอง",
-          "contact": " ติดต่อช่าง ตาม กษิดิ์เดช 099-0129797"
+          "equipment": "MM305 I/TOFF 12 ",
+          "contact": " ติดต่อช่าง โด่ง  094-7467526",
+          "detail": "Machine flange facing RF flange 6\" 150# = 1fl .3/4\"/1\""
         },
         {
           "id": 6,
@@ -133,9 +136,9 @@
     },
     {
       "date": "21/12/2569",
-      "savedAt": "2026-12-21T11:10:03.295Z",
+      "savedAt": "2026-12-21T11:15:43.247Z",
       "dateKey": "2026-12-21",
-      "modifiedAt": "2026-12-21T11:10:03.295Z",
+      "modifiedAt": "2026-12-21T11:15:43.247Z",
       "teams": [
         {
           "id": 1,
@@ -11983,5 +11986,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-21T11:10:03.295Z"
+  "lastUpdated": "2026-12-21T11:15:43.247Z"
 }
