@@ -5,7 +5,7 @@
       "day_th": "23 ธันวาคม 2569",
       "dateKey": "2026-12-23",
       "savedAt": "2026-12-23T00:00:00.000Z",
-      "modifiedAt": "2026-12-22T09:58:11.068Z",
+      "modifiedAt": "2026-12-22T10:06:40.044Z",
       "teams": [
         {
           "id": 1,
@@ -31,7 +31,7 @@
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TOFF-12",
           "contact": "ติดต่อช่าง โด่ง  094-7467526",
-          "detail": "Machine flange facing RF flange 1/2\"- 6\""
+          "detail": "Machine flange facing RF flange 1/2\"- 6\"\nรอ Confirm"
         },
         {
           "id": 3,
@@ -100,15 +100,16 @@
         },
         {
           "id": 8,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
+          "jobType": "OTHER",
+          "site": "INSEE Shop",
+          "jobNo": "-",
+          "depart": "09:00",
+          "arrive": "10:00",
+          "members": "กรานต์, คิง, ป๋อ",
+          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TIFF-40, TIFF-27, TOFF-12",
+          "contact": "K.สุรพล (หนู) 087-8996187",
+          "detail": "ส่งเครื่องกลึงลูกค้า INSEE"
         },
         {
           "id": 9,
@@ -138,9 +139,9 @@
     },
     {
       "date": "22/12/2569",
-      "savedAt": "2026-12-22T09:58:11.968Z",
+      "savedAt": "2026-12-22T10:06:40.052Z",
       "dateKey": "2026-12-22",
-      "modifiedAt": "2026-12-22T09:58:11.968Z",
+      "modifiedAt": "2026-12-22T10:06:40.052Z",
       "teams": [
         {
           "id": 1,
@@ -11987,5 +11988,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-22T09:58:11.968Z"
+  "lastUpdated": "2026-12-22T10:06:40.052Z"
 }
