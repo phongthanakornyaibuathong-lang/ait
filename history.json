@@ -5,7 +5,7 @@
       "day_th": "23 ธันวาคม 2569",
       "dateKey": "2026-12-23",
       "savedAt": "2026-12-23T00:00:00.000Z",
-      "modifiedAt": "2026-12-22T10:06:40.044Z",
+      "modifiedAt": "2026-12-22T11:11:48.021Z",
       "teams": [
         {
           "id": 1,
@@ -18,7 +18,7 @@
           "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "-",
           "contact": "ช่าง มีน 095-8895865",
-          "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky\nไปกับทีม ทัส"
+          "detail": "ดูงานและประสานงาน\nExchanger Cleaning บ.4 Lucky ไปกับทีม ทัช"
         },
         {
           "id": 2,
@@ -31,7 +31,7 @@
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TOFF-12",
           "contact": "ติดต่อช่าง โด่ง  094-7467526",
-          "detail": "Machine flange facing RF flange 1/2\"- 6\"\nรอ Confirm"
+          "detail": "Machine flange facing RF\nflange 1/2\"- 6\" "
         },
         {
           "id": 3,
@@ -44,7 +44,7 @@
           "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "TSF 24",
           "contact": " ติดต่อช่าง โอม Watcharasak S. ",
-          "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321\nงานตัดสลับValve \nSafety & Toolbox talk 7:00น."
+          "detail": "Pipe Cold Cutting & Bevel\n24\" THK 50 mm. Mat's SS 321 งานตัด\nสลับValve Safety & Toolbox talk 7:00น."
         },
         {
           "id": 4,
@@ -57,7 +57,7 @@
           "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "-",
           "contact": " ติดต่อช่าง โอม Watcharasak S. ",
-          "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve\nงานตัดสลับValve \nSafety & Toolbox talk 7:00น."
+          "detail": "ประสานงานประชุม และดูแล\nงาน งานตัดสลับValve งานตัดสลับValve\nSafety & Toolbox talk 7:00u."
         },
         {
           "id": 5,
@@ -70,7 +70,7 @@
           "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "MM305 I/TOFF 12 ",
           "contact": " ติดต่อช่าง โด่ง  094-7467526",
-          "detail": "Machine flange facing RF flange 6\" 150# = 1fl .3/4\"/1\""
+          "detail": "รายละเอียด: Machine flange facing RF\nflange 6\" 150# = 1fl .3/4\"/1\""
         },
         {
           "id": 6,
@@ -83,7 +83,7 @@
           "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
           "equipment": "Hydraulic torque / Hand torque ",
           "contact": "   ติดต่อช่าง โด่ง  094-7467526",
-          "detail": "Torque bolt Basket Valve 24\" Stud M20 AF 30 mm.\nเครื่องมืออยู่หน้างาน\nSafety & Toolbox talk 7:00น."
+          "detail": "Torque bolt Basket Valve 24\" Stud M20 AF 32 mm. งานตัดสลับValve"
         },
         {
           "id": 7,
@@ -92,7 +92,7 @@
           "jobNo": "Job No. JB260390",
           "depart": "06:00",
           "arrive": "07:00",
-          "members": "อั๋น, ฟีล์ม, ดำ",
+          "members": "คิง, ฟีล์ม, คิว",
           "vehicle": "ผบ 6279 (แครี่บอย)",
           "equipment": "TTFF-24 (New)",
           "contact": "  ติดต่อช่าง มีน ทีฆทัศน์  095-8895865",
@@ -105,7 +105,7 @@
           "jobNo": "-",
           "depart": "09:00",
           "arrive": "10:00",
-          "members": "กรานต์, คิง, ป๋อ",
+          "members": "กรานต์, ป๋อ",
           "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
           "equipment": "TIFF-40, TIFF-27, TOFF-12",
           "contact": "K.สุรพล (หนู) 087-8996187",
@@ -113,15 +113,16 @@
         },
         {
           "id": 9,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
+          "jobType": "TRAINING",
+          "site": "STECON Area 17 training center Room 3",
+          "jobNo": "อบรม Hot work / Grinder Safety /Grinding Machine",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "ทาม, ปาย, ดำ, อั๋น",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "",
-          "contact": ""
+          "contact": "",
+          "detail": " Hot work / Grinder Safety เวลา 08.00-09.30 น.\nGrinding Machine (Verification of Competency: VOC)  เวลา 09.30-10.30 น."
         },
         {
           "id": 10,
@@ -139,9 +140,9 @@
     },
     {
       "date": "22/12/2569",
-      "savedAt": "2026-12-22T10:06:41.072Z",
+      "savedAt": "2026-12-22T11:11:48.042Z",
       "dateKey": "2026-12-22",
-      "modifiedAt": "2026-12-22T10:06:41.072Z",
+      "modifiedAt": "2026-12-22T11:11:48.042Z",
       "teams": [
         {
           "id": 1,
@@ -11988,5 +11989,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-22T10:06:41.072Z"
+  "lastUpdated": "2026-12-22T11:11:48.042Z"
 }
