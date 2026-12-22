@@ -5,7 +5,7 @@
       "day_th": "23 ธันวาคม 2569",
       "dateKey": "2026-12-23",
       "savedAt": "2026-12-23T00:00:00.000Z",
-      "modifiedAt": "2026-12-22T09:29:21.161Z",
+      "modifiedAt": "2026-12-22T09:32:43.094Z",
       "teams": [
         {
           "id": 1,
@@ -14,10 +14,11 @@
           "jobNo": "Job No, JB260365",
           "depart": "06:30",
           "arrive": "08:00",
-          "members": "ทัช, บิ๊ก, โอม",
-          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "members": "บิ๊ก",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "-",
-          "contact": "ช่าง มีน 095-8895865"
+          "contact": "ช่าง มีน 095-8895865",
+          "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky\nไปกับทีม ทัส"
         },
         {
           "id": 2,
@@ -29,19 +30,21 @@
           "members": "ทาม, โอ๊ด, บีม",
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TOFF-12",
-          "contact": "ติดต่อช่าง โด่ง  094-7467526"
+          "contact": "ติดต่อช่าง โด่ง  094-7467526",
+          "detail": "Machine flange facing RF flange 1/2\"- 6\""
         },
         {
           "id": 3,
-          "jobType": "FLANGE",
-          "site": "UCS ศรีราชา (Thai oil CFP site)",
-          "jobNo": "Job No, JB260386 ",
-          "depart": "06:00",
-          "arrive": "07:30",
-          "members": "คิง, คิว, อองรี",
-          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-          "equipment": "TOFF-12 / TTFF 24",
-          "contact": "ติดต่อช่าง สรศักดิ์ แบงค์ 082-0230422"
+          "jobType": "COLD_CUT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260322",
+          "depart": "05:30",
+          "arrive": "07:00",
+          "members": "บอย, ปาย, ป๊อก",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "TSF 24",
+          "contact": " ติดต่อช่าง โอม Watcharasak S. ",
+          "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321\nงานตัดสลับValve"
         },
         {
           "id": 4,
@@ -131,9 +134,9 @@
     },
     {
       "date": "22/12/2569",
-      "savedAt": "2026-12-22T09:29:21.176Z",
+      "savedAt": "2026-12-22T09:32:43.101Z",
       "dateKey": "2026-12-22",
-      "modifiedAt": "2026-12-22T09:29:21.176Z",
+      "modifiedAt": "2026-12-22T09:32:43.101Z",
       "teams": [
         {
           "id": 1,
@@ -11980,5 +11983,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-22T09:29:21.176Z"
+  "lastUpdated": "2026-12-22T09:32:43.101Z"
 }
