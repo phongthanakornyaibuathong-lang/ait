@@ -5,19 +5,20 @@
       "day_th": "24 ธันวาคม 2569",
       "dateKey": "2026-12-24",
       "savedAt": "2026-12-24T00:00:00.000Z",
-      "modifiedAt": "2026-12-23T11:10:21.517Z",
+      "modifiedAt": "2026-12-23T11:13:37.055Z",
       "teams": [
         {
           "id": 1,
           "jobType": "OTHER",
           "site": "SCC ศรีราชา (Thai oil CFP Site)",
           "jobNo": "Job No, JB260365",
-          "depart": "05:30",
+          "depart": "06:00",
           "arrive": "07:00",
           "members": "บิ๊ก",
-          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "-",
-          "contact": "ช่าง มีน 095-8895865"
+          "contact": "ช่าง มีน 095-8895865",
+          "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
         },
         {
           "id": 2,
@@ -29,19 +30,21 @@
           "members": "ทาม, โอ๊ด, บีม",
           "vehicle": "ผบ 6278 (แครี่บอย)",
           "equipment": "TOFF-12",
-          "contact": "ติดต่อช่าง โด่ง  094-7467526"
+          "contact": "ติดต่อช่าง โด่ง  094-7467526",
+          "detail": "Machine flange facing RF flange 1/2\"- 6\""
         },
         {
           "id": 3,
           "jobType": "COLD_CUT",
           "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
           "jobNo": "Job No. JB260322",
-          "depart": "05:30",
+          "depart": "06:00",
           "arrive": "07:00",
           "members": "บอย, ปาย, ป๊อก",
-          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "TSF 24",
-          "contact": " ติดต่อช่าง โอม Watcharasak S. "
+          "contact": " ติดต่อช่าง โอม Watcharasak S. ",
+          "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321 งานตัดสลับValve"
         },
         {
           "id": 4,
@@ -51,21 +54,23 @@
           "depart": "05:30",
           "arrive": "07:00",
           "members": "ทัช, โอม",
-          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "-",
-          "contact": " ติดต่อช่าง โอม Watcharasak S. "
+          "contact": " ติดต่อช่าง โอม Watcharasak S. ",
+          "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve"
         },
         {
           "id": 5,
           "jobType": "FLANGE",
-          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-          "jobNo": "Job No. JB260389  ",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "เป้, ปลาย, อองรี",
-          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
-          "equipment": "MM305 I/TOFF 12 ",
-          "contact": " ติดต่อช่าง โด่ง  094-7467526"
+          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobNo": "Job No. JB260391",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "ฟีล์ม, ปลาย, อองรี",
+          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TOFF 12 ",
+          "contact": "ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014",
+          "detail": "Machine flange facing RF flange 2\" 6\""
         },
         {
           "id": 6,
@@ -131,9 +136,9 @@
     },
     {
       "date": "23/12/2569",
-      "savedAt": "2026-12-23T11:10:21.532Z",
+      "savedAt": "2026-12-23T11:13:38.189Z",
       "dateKey": "2026-12-23",
-      "modifiedAt": "2026-12-23T11:10:21.532Z",
+      "modifiedAt": "2026-12-23T11:13:38.189Z",
       "teams": [
         {
           "id": 1,
@@ -11982,5 +11987,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-23T11:10:21.532Z"
+  "lastUpdated": "2026-12-23T11:13:38.189Z"
 }
