@@ -5,13 +5,13 @@
       "jobType": "OTHER",
       "site": "SCC ศรีราชา (Thai oil CFP Site)",
       "jobNo": "Job No, JB260365",
-      "depart": "06:30",
-      "arrive": "08:00",
-      "members": "ทัช, บิ๊ก, โอม",
-      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "depart": "05:30",
+      "arrive": "07:00",
+      "members": "บิ๊ก",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "-",
       "contact": "ช่าง มีน 095-8895865",
-      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
+      "detail": "ดูงานและประสานงาน\nExchanger Cleaning บ.4 Lucky ไปกับทีม ทัช"
     },
     {
       "id": 2,
@@ -24,33 +24,33 @@
       "vehicle": "ผบ 6278 (แครี่บอย)",
       "equipment": "TOFF-12",
       "contact": "ติดต่อช่าง โด่ง  094-7467526",
-      "detail": "Machine flange facing RF flange 1/2\"- 6\""
+      "detail": "Machine flange facing RF\nflange 1/2\"- 6\" "
     },
     {
       "id": 3,
-      "jobType": "FLANGE",
-      "site": "UCS ศรีราชา (Thai oil CFP site)",
-      "jobNo": "Job No, JB260386 ",
-      "depart": "06:00",
-      "arrive": "07:30",
-      "members": "คิง, คิว, อองรี",
-      "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-      "equipment": "TOFF-12 / TTFF 24",
-      "contact": "ติดต่อช่าง สรศักดิ์ แบงค์ 082-0230422",
-      "detail": "Machine flange facing RF flange 10\" = 1fl."
+      "jobType": "COLD_CUT",
+      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+      "jobNo": "Job No. JB260322",
+      "depart": "05:30",
+      "arrive": "07:00",
+      "members": "บอย, ปาย, ป๊อก",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+      "equipment": "TSF 24",
+      "contact": " ติดต่อช่าง โอม Watcharasak S. ",
+      "detail": "Pipe Cold Cutting & Bevel\n24\" THK 50 mm. Mat's SS 321 งานตัด\nสลับValve Safety & Toolbox talk 7:00น."
     },
     {
       "id": 4,
-      "jobType": "OTHER",
-      "site": "SCC-ERU-J.303 (Thai oil (CFP) Site )",
-      "jobNo": "Site Survey",
-      "depart": "08:30",
-      "arrive": "10:00",
-      "members": "บอย, ปาย",
-      "vehicle": "ผบ 6279 (แครี่บอย)",
+      "jobType": "COLD_CUT",
+      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+      "jobNo": "Job No. JB260322  ",
+      "depart": "05:30",
+      "arrive": "07:00",
+      "members": "ทัช, โอม",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "-",
-      "contact": " ช่าง  แมน 092-4872719",
-      "detail": "ดูงานคว้านรู Pipe 2\" ผรม. LCN"
+      "contact": " ติดต่อช่าง โอม Watcharasak S. ",
+      "detail": "ประสานงานประชุม และดูแล\nงาน งานตัดสลับValve งานตัดสลับValve\nSafety & Toolbox talk 7:00u."
     },
     {
       "id": 5,
@@ -59,61 +59,63 @@
       "jobNo": "Job No. JB260389  ",
       "depart": "06:30",
       "arrive": "08:00",
-      "members": "เป้, ปลาย, ป๊อก",
-      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+      "members": "เป้, ปลาย, อองรี",
+      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
       "equipment": "MM305 I/TOFF 12 ",
       "contact": " ติดต่อช่าง โด่ง  094-7467526",
-      "detail": "Machine flange facing RF flange 6\" 150# = 1fl .3/4\"/1\""
+      "detail": "รายละเอียด: Machine flange facing RF\nflange 6\" 150# = 1fl .3/4\"/1\""
     },
     {
       "id": 6,
-      "jobType": "COLD_CUT",
+      "jobType": "BOLT",
       "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
       "jobNo": "Job No. JB260322",
-      "depart": "12:00",
-      "arrive": "13:00",
-      "members": "บอย, ปาย",
-      "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
-      "equipment": "-",
+      "depart": "05:30",
+      "arrive": "07:00",
+      "members": "นัฐ, แชมป์",
+      "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
+      "equipment": "Hydraulic torque / Hand torque ",
       "contact": "   ติดต่อช่าง โด่ง  094-7467526",
-      "detail": "1.เตรียมงานตัด นำของเข้า เช็คเครื่อง ด้านใน Site \n2.ดูงานย้ายของ MMM"
+      "detail": "Torque bolt Basket Valve 24\" Stud M20 AF 32 mm. งานตัดสลับValve"
     },
     {
       "id": 7,
-      "jobType": "ROBOT",
-      "site": "Thai Nitrate",
-      "jobNo": "Job No. JB260388  ",
-      "depart": "08:00",
-      "arrive": "09:30",
-      "members": "ป๋อ",
+      "jobType": "FLANGE",
+      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+      "jobNo": "Job No. JB260390",
+      "depart": "06:00",
+      "arrive": "07:00",
+      "members": "คิง, ฟีล์ม, คิว",
       "vehicle": "ผบ 6279 (แครี่บอย)",
-      "equipment": "Robot tool",
-      "contact": "ติดต่อช่าง ทีฆายุ  แทนทอง 080-0511286",
-      "detail": "PM เปลี่ยนน้ำมัน\nไปกับ ผรม."
+      "equipment": "TTFF-24 (New)",
+      "contact": "  ติดต่อช่าง มีน ทีฆทัศน์  095-8895865",
+      "detail": "Machine flange facing RF flange 10\" = 4 fl."
     },
     {
       "id": 8,
-      "jobType": "STANDBY",
-      "site": "",
-      "jobNo": "",
-      "depart": "",
-      "arrive": "",
-      "members": "",
-      "vehicle": "",
-      "equipment": "",
-      "contact": ""
+      "jobType": "OTHER",
+      "site": "INSEE Shop",
+      "jobNo": "-",
+      "depart": "09:00",
+      "arrive": "10:00",
+      "members": "กรานต์, ป๋อ",
+      "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+      "equipment": "TIFF-40, TIFF-27, TOFF-12",
+      "contact": "K.สุรพล (หนู) 087-8996187",
+      "detail": "ส่งเครื่องกลึงลูกค้า INSEE"
     },
     {
       "id": 9,
-      "jobType": "STANDBY",
-      "site": "",
-      "jobNo": "",
-      "depart": "",
-      "arrive": "",
-      "members": "",
-      "vehicle": "",
+      "jobType": "TRAINING",
+      "site": "STECON Area 17 training center Room 3",
+      "jobNo": "อบรม Hot work / Grinder Safety /Grinding Machine",
+      "depart": "06:30",
+      "arrive": "08:00",
+      "members": "ทาม, ปาย, ดำ, อั๋น",
+      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
       "equipment": "",
-      "contact": ""
+      "contact": "",
+      "detail": " Hot work / Grinder Safety เวลา 08.00-09.30 น.\nGrinding Machine (Verification of Competency: VOC)  เวลา 09.30-10.30 น."
     },
     {
       "id": 10,
@@ -128,7 +130,7 @@
       "contact": ""
     }
   ],
-  "lastUpdated": "2026-12-22T11:15:17.238Z",
+  "lastUpdated": "2026-12-23T11:10:21.532Z",
   "updatedBy": "Nine",
-  "date": "22/12/2569"
+  "date": "23/12/2569"
 }
