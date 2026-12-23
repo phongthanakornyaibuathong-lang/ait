@@ -1,11 +1,139 @@
 {
   "history": [
     {
-      "date": "23 ธันวาคม 2569",
-      "day_th": "23 ธันวาคม 2569",
+      "date": "24 ธันวาคม 2569",
+      "day_th": "24 ธันวาคม 2569",
+      "dateKey": "2026-12-24",
+      "savedAt": "2026-12-24T00:00:00.000Z",
+      "modifiedAt": "2026-12-23T11:10:21.517Z",
+      "teams": [
+        {
+          "id": 1,
+          "jobType": "OTHER",
+          "site": "SCC ศรีราชา (Thai oil CFP Site)",
+          "jobNo": "Job No, JB260365",
+          "depart": "05:30",
+          "arrive": "07:00",
+          "members": "บิ๊ก",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "-",
+          "contact": "ช่าง มีน 095-8895865"
+        },
+        {
+          "id": 2,
+          "jobType": "FLANGE",
+          "site": "Shino thai  แหลมฉบัง  (yard 32 ไร่)",
+          "jobNo": "Job No, JB260387",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "ทาม, โอ๊ด, บีม",
+          "vehicle": "ผบ 6278 (แครี่บอย)",
+          "equipment": "TOFF-12",
+          "contact": "ติดต่อช่าง โด่ง  094-7467526"
+        },
+        {
+          "id": 3,
+          "jobType": "COLD_CUT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260322",
+          "depart": "05:30",
+          "arrive": "07:00",
+          "members": "บอย, ปาย, ป๊อก",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "TSF 24",
+          "contact": " ติดต่อช่าง โอม Watcharasak S. "
+        },
+        {
+          "id": 4,
+          "jobType": "COLD_CUT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260322  ",
+          "depart": "05:30",
+          "arrive": "07:00",
+          "members": "ทัช, โอม",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "-",
+          "contact": " ติดต่อช่าง โอม Watcharasak S. "
+        },
+        {
+          "id": 5,
+          "jobType": "FLANGE",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260389  ",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "เป้, ปลาย, อองรี",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "equipment": "MM305 I/TOFF 12 ",
+          "contact": " ติดต่อช่าง โด่ง  094-7467526"
+        },
+        {
+          "id": 6,
+          "jobType": "BOLT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260322",
+          "depart": "05:30",
+          "arrive": "07:00",
+          "members": "นัฐ, แชมป์",
+          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
+          "equipment": "Hydraulic torque / Hand torque ",
+          "contact": "   ติดต่อช่าง โด่ง  094-7467526"
+        },
+        {
+          "id": 7,
+          "jobType": "FLANGE",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260390",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "คิง, ฟีล์ม, คิว",
+          "vehicle": "ผบ 6279 (แครี่บอย)",
+          "equipment": "TTFF-24 (New)",
+          "contact": "  ติดต่อช่าง มีน ทีฆทัศน์  095-8895865"
+        },
+        {
+          "id": 8,
+          "jobType": "OTHER",
+          "site": "ศูนย์โตโยต้า โขดหิน",
+          "jobNo": "-",
+          "depart": "08:30",
+          "arrive": "09:00",
+          "members": "ป๋อ",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "",
+          "contact": ""
+        },
+        {
+          "id": 9,
+          "jobType": "STANDBY",
+          "site": "",
+          "jobNo": "",
+          "depart": "",
+          "arrive": "",
+          "members": "",
+          "vehicle": "",
+          "equipment": "",
+          "contact": ""
+        },
+        {
+          "id": 10,
+          "jobType": "STANDBY",
+          "site": "",
+          "jobNo": "",
+          "depart": "",
+          "arrive": "",
+          "members": "",
+          "vehicle": "",
+          "equipment": "",
+          "contact": ""
+        }
+      ]
+    },
+    {
+      "date": "23/12/2569",
+      "savedAt": "2026-12-23T11:10:21.532Z",
       "dateKey": "2026-12-23",
-      "savedAt": "2026-12-23T00:00:00.000Z",
-      "modifiedAt": "2026-12-22T11:15:15.779Z",
+      "modifiedAt": "2026-12-23T11:10:21.532Z",
       "teams": [
         {
           "id": 1,
@@ -11852,142 +11980,7 @@
           "contact": ""
         }
       ]
-    },
-    {
-      "date": "11/9/2569",
-      "savedAt": "2026-09-11T11:34:27.867Z",
-      "dateKey": "2026-09-11",
-      "modifiedAt": "2026-09-11T11:34:27.867Z",
-      "teams": [
-        {
-          "id": 1,
-          "jobType": "BOLT",
-          "site": "INSEE/ Offshore",
-          "jobNo": "Job No JB260187",
-          "depart": "",
-          "arrive": "",
-          "members": "ทาม",
-          "vehicle": "",
-          "equipment": "Hydraulic torque",
-          "contact": "ช่าง พรเทพ ตือ INSEE 065-9494555",
-          "detail": "เดินทางกลับระยอง"
-        },
-        {
-          "id": 2,
-          "jobType": "BOLT",
-          "site": "INSEE / GSP#6",
-          "jobNo": "Job No JB260250 Team 3.",
-          "depart": "07:00",
-          "arrive": "08:00",
-          "members": "บอย, กาน(นำ), ปลาย",
-          "vehicle": "กบ 2192 (4 ประตู)",
-          "equipment": "Hydraulic torque",
-          "contact": "K.วันชนะ (โอเล่)  083-1519428",
-          "detail": "Torque Bolt Flange 24\"x150#, 24\"x300# A/F 50, 60 mm"
-        },
-        {
-          "id": 3,
-          "jobType": "FLANGE",
-          "site": "SCC  ศรีราชา (Work Shop)",
-          "jobNo": "Job No JB260241 Lot.17",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "ปาย, โอม",
-          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
-          "equipment": "TOFF-12",
-          "contact": "ช่าง เพียว เพิ่มพงศ์ 0926216363",
-          "detail": ""
-        },
-        {
-          "id": 4,
-          "jobType": "FLANGE",
-          "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260242 Lot.18",
-          "depart": "06:00",
-          "arrive": "07:30",
-          "members": "บิ๊ก, บีม, ต้าร์",
-          "vehicle": "ผบ 6278 (แครี่บอย)",
-          "equipment": "TOFF-12",
-          "contact": "ช่าง กับตัน 080-0471014",
-          "detail": "Machine RF Flange ½”-6”  "
-        },
-        {
-          "id": 5,
-          "jobType": "FLANGE",
-          "site": "UCS ศรีราชา (Thaioil CFP site)",
-          "jobNo": "Job NoJB260243 Lot. 8",
-          "depart": "06:00",
-          "arrive": "07:30",
-          "members": "อั๋น, คิว, อองรี",
-          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-          "equipment": "TOFF-12",
-          "contact": "ช่าง โตโต้ 092-3974539 ",
-          "detail": "Machine RF Flange ½”-6”  "
-        },
-        {
-          "id": 6,
-          "jobType": "BOLT",
-          "site": "INSEE / GSP#6",
-          "jobNo": "Job No JB260250 Team 1.",
-          "depart": "07:00",
-          "arrive": "08:00",
-          "members": "นัฐ, ป๋อ, โอ๊ด",
-          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
-          "equipment": "Hydraulic torque",
-          "contact": "K.วันชนะ (โอเล่)  083-1519428",
-          "detail": "Torque Bolt Flange 24\"x150#, 24\"x300# A/F 50, 60 mm"
-        },
-        {
-          "id": 7,
-          "jobType": "BOLT",
-          "site": "INSEE / GSP#6",
-          "jobNo": "Job No JB260250 Team 2.",
-          "depart": "07:00",
-          "arrive": "08:00",
-          "members": "แชมป์, เอิร์ก, ป๊อก",
-          "vehicle": "ผบ 6279 (แครี่บอย)",
-          "equipment": "Hydraulic torque",
-          "contact": "K.วันชนะ (โอเล่)  083-1519428",
-          "detail": "Torque Bolt Flange 24\"x150#, 24\"x300# A/F 50, 60 mm"
-        },
-        {
-          "id": 8,
-          "jobType": "BOLT",
-          "site": "IRPC / RDCC Unit 51",
-          "jobNo": "Job No JB260171",
-          "depart": "07:00",
-          "arrive": "08:00",
-          "members": "กรานต์, เป้, คิง, ฟีล์ม, เฟิร์ส",
-          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
-          "equipment": "Hydraulic torque",
-          "contact": "K.ดิว ณัฐพนธ์ 093-419-2250"
-        },
-        {
-          "id": 9,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 10,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": " ",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-22T11:15:17.238Z"
+  "lastUpdated": "2026-12-23T11:10:21.532Z"
 }
