@@ -5,7 +5,7 @@
       "day_th": "25 ธันวาคม 2569",
       "dateKey": "2026-12-25",
       "savedAt": "2026-12-25T00:00:00.000Z",
-      "modifiedAt": "2026-12-24T11:41:06.107Z",
+      "modifiedAt": "2026-12-24T11:42:36.236Z",
       "teams": [
         {
           "id": 1,
@@ -41,7 +41,7 @@
           "depart": "06:00",
           "arrive": "07:00",
           "members": "บอย, ปาย, ป๊อก",
-          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "TSF 24",
           "contact": " ติดต่อช่าง โอม Watcharasak S. ",
           "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321 งานตัดสลับValve"
@@ -54,7 +54,7 @@
           "depart": "05:30",
           "arrive": "07:00",
           "members": "ทัช, โอม",
-          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "-",
           "contact": " ติดต่อช่าง โอม Watcharasak S. ",
           "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve"
@@ -138,9 +138,9 @@
     },
     {
       "date": "24/12/2569",
-      "savedAt": "2026-12-24T11:41:06.892Z",
+      "savedAt": "2026-12-24T11:42:36.250Z",
       "dateKey": "2026-12-24",
-      "modifiedAt": "2026-12-24T11:41:06.892Z",
+      "modifiedAt": "2026-12-24T11:42:36.250Z",
       "teams": [
         {
           "id": 1,
@@ -11990,5 +11990,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-24T11:41:06.892Z"
+  "lastUpdated": "2026-12-24T11:42:36.250Z"
 }
