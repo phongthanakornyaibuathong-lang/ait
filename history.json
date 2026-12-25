@@ -1,11 +1,139 @@
 {
   "history": [
     {
-      "date": "25 ธันวาคม 2569",
-      "day_th": "25 ธันวาคม 2569",
+      "date": "26 ธันวาคม 2569",
+      "day_th": "26 ธันวาคม 2569",
+      "dateKey": "2026-12-26",
+      "savedAt": "2026-12-26T00:00:00.000Z",
+      "modifiedAt": "2026-12-25T09:40:11.471Z",
+      "teams": [
+        {
+          "id": 1,
+          "jobType": "OTHER",
+          "site": "SCC ศรีราชา (Thai oil CFP Site)",
+          "jobNo": "Job No, JB260365",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "บิ๊ก",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "-",
+          "contact": "ช่าง มีน 095-8895865"
+        },
+        {
+          "id": 2,
+          "jobType": "FLANGE",
+          "site": "Shino thai  แหลมฉบัง  (yard 32 ไร่)",
+          "jobNo": "Job No, JB260387",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "ทาม, โอ๊ด, บีม",
+          "vehicle": "ผบ 6278 (แครี่บอย)",
+          "equipment": "TOFF-12",
+          "contact": "ติดต่อช่าง โด่ง  094-7467526"
+        },
+        {
+          "id": 3,
+          "jobType": "COLD_CUT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260322",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "บอย, ปาย, ป๊อก",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "TSF 24",
+          "contact": " ติดต่อช่าง โอม Watcharasak S. "
+        },
+        {
+          "id": 4,
+          "jobType": "COLD_CUT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Job No. JB260322  ",
+          "depart": "05:30",
+          "arrive": "07:00",
+          "members": "ทัช, โอม",
+          "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+          "equipment": "-",
+          "contact": " ติดต่อช่าง โอม Watcharasak S. "
+        },
+        {
+          "id": 5,
+          "jobType": "FLANGE",
+          "site": "SCC ศรีราชา (Thaioil CFP Site)",
+          "jobNo": "Job No. JB260391",
+          "depart": "06:00",
+          "arrive": "07:00",
+          "members": "ฟีล์ม, ปลาย, อองรี",
+          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TOFF 12 ",
+          "contact": "ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014"
+        },
+        {
+          "id": 6,
+          "jobType": "BOLT",
+          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+          "jobNo": "Site Survey ",
+          "depart": "06:30",
+          "arrive": "08:00",
+          "members": "นัฐ, แชมป์, อั๋น",
+          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+          "equipment": "",
+          "contact": "  ติดต่อช่าง หนุ่ม อนุชิต 095-2874798"
+        },
+        {
+          "id": 7,
+          "jobType": "COLD_CUT",
+          "site": "Q-tech (Thai oil (CFP) Site)/Brown field ",
+          "jobNo": "Site Survey ",
+          "depart": "08:30",
+          "arrive": "10:00",
+          "members": "เป้, คิง",
+          "vehicle": "ผบ 6279 (แครี่บอย)",
+          "equipment": "",
+          "contact": "ติดต่อ ช่าง สุรชาติ (ช่างโต้ง)085-3886225 "
+        },
+        {
+          "id": 8,
+          "jobType": "STANDBY",
+          "site": "ศูนย์โตโยต้า โขดหิน",
+          "jobNo": "-",
+          "depart": "",
+          "arrive": "",
+          "members": "",
+          "vehicle": "",
+          "equipment": "",
+          "contact": ""
+        },
+        {
+          "id": 9,
+          "jobType": "STANDBY",
+          "site": "",
+          "jobNo": "",
+          "depart": "",
+          "arrive": "",
+          "members": "",
+          "vehicle": "",
+          "equipment": "",
+          "contact": ""
+        },
+        {
+          "id": 10,
+          "jobType": "STANDBY",
+          "site": "",
+          "jobNo": "",
+          "depart": "",
+          "arrive": "",
+          "members": "",
+          "vehicle": "",
+          "equipment": "",
+          "contact": ""
+        }
+      ]
+    },
+    {
+      "date": "25/12/2569",
+      "savedAt": "2026-12-25T09:40:11.480Z",
       "dateKey": "2026-12-25",
-      "savedAt": "2026-12-25T00:00:00.000Z",
-      "modifiedAt": "2026-12-24T11:42:36.236Z",
+      "modifiedAt": "2026-12-25T09:40:11.480Z",
       "teams": [
         {
           "id": 1,
@@ -11857,138 +11985,7 @@
           "contact": ""
         }
       ]
-    },
-    {
-      "date": "14/9/2569",
-      "savedAt": "2026-09-14T10:59:17.031Z",
-      "dateKey": "2026-09-14",
-      "modifiedAt": "2026-09-14T10:59:17.031Z",
-      "teams": [
-        {
-          "id": 1,
-          "jobType": "FLANGE",
-          "site": "SCC  ศรีราชา (Workshop)",
-          "jobNo": "Job No JB260256  Lot.18",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "ปาย, โอม, คิว",
-          "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
-          "equipment": "TOFF-12",
-          "contact": "ช่าง เพียว เพิ่มพงศ์ 0926216363"
-        },
-        {
-          "id": 2,
-          "jobType": "FLANGE",
-          "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "Job No, JB260257  Lot.19",
-          "depart": "06:00",
-          "arrive": "07:00",
-          "members": "บิ๊ก, บีม, ต้าร์",
-          "vehicle": "ผบ 6278 (แครี่บอย)",
-          "equipment": "TOFF-12",
-          "contact": "ช่าง กับตัน 080-0471014",
-          "detail": "Machine RF Flange ½”-6”  "
-        },
-        {
-          "id": 3,
-          "jobType": "COLD_CUT",
-          "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-          "jobNo": "Job No JB260258  Lot.8 ",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "บอย, คิง, ฟีล์ม, ปลาย",
-          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-          "equipment": "TSF 30",
-          "contact": "ช่าง โด่ง  094-7467526",
-          "detail": "Cutting & Bevel Pipe 30'' TKH  58 mm. ,28'  TKH 26.97  mm. Bevel \" Mat's SS 321"
-        },
-        {
-          "id": 4,
-          "jobType": "ROBOT",
-          "site": "Thai Gypsum (Ayuttaya)",
-          "jobNo": "Job JB260133-02 ",
-          "depart": "07:00",
-          "arrive": "10:30",
-          "members": "นาย, ป๋อ, เอิร์ก",
-          "vehicle": "ผบ 6279 (แครี่บอย)",
-          "equipment": "Robot tool",
-          "contact": "K. จูเนียร์  089-117-1422",
-          "detail": "Replace Shaft Axis 2-3 Robot IRB460_ABB "
-        },
-        {
-          "id": 5,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 6,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 7,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 8,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 9,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": "",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        },
-        {
-          "id": 10,
-          "jobType": "STANDBY",
-          "site": "",
-          "jobNo": " ",
-          "depart": "",
-          "arrive": "",
-          "members": "",
-          "vehicle": "",
-          "equipment": "",
-          "contact": ""
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-24T11:42:37.051Z"
+  "lastUpdated": "2026-12-25T09:40:11.480Z"
 }
