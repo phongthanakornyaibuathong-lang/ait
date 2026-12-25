@@ -8,7 +8,7 @@
       "depart": "06:00",
       "arrive": "07:00",
       "members": "บิ๊ก",
-      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "-",
       "contact": "ช่าง มีน 095-8895865",
       "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
@@ -34,7 +34,7 @@
       "depart": "06:00",
       "arrive": "07:00",
       "members": "บอย, ปาย, ป๊อก",
-      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "TSF 24",
       "contact": " ติดต่อช่าง โอม Watcharasak S. ",
       "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321 งานตัดสลับValve"
@@ -47,7 +47,7 @@
       "depart": "05:30",
       "arrive": "07:00",
       "members": "ทัช, โอม",
-      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "-",
       "contact": " ติดต่อช่าง โอม Watcharasak S. ",
       "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve"
@@ -67,38 +67,39 @@
     },
     {
       "id": 6,
+      "jobType": "BOLT",
+      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+      "jobNo": "Site Survey ",
+      "depart": "06:30",
+      "arrive": "08:00",
+      "members": "นัฐ, แชมป์, อั๋น",
+      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "equipment": "",
+      "contact": "  ติดต่อช่าง หนุ่ม อนุชิต 095-2874798",
+      "detail": "ดูหน้างาน \n- Tension 16\"CL2500,4500 ประมาณ 10 Joint +++ \n- Hydraulic \n- Hand Torque"
+    },
+    {
+      "id": 7,
+      "jobType": "COLD_CUT",
+      "site": "Q-tech (Thai oil (CFP) Site)/Brown field ",
+      "jobNo": "Site Survey ",
+      "depart": "08:30",
+      "arrive": "10:00",
+      "members": "เป้, คิง",
+      "vehicle": "ผบ 6279 (แครี่บอย)",
+      "equipment": "",
+      "contact": "ติดต่อ ช่าง สุรชาติ (ช่างโต้ง)085-3886225 ",
+      "detail": "ดูหน้างาน \n-Cold Cut Pipe\nAlloy 16\" 6 จุดกับ 3 จุด "
+    },
+    {
+      "id": 8,
       "jobType": "STANDBY",
-      "site": "",
-      "jobNo": "",
+      "site": "ศูนย์โตโยต้า โขดหิน",
+      "jobNo": "-",
       "depart": "",
       "arrive": "",
       "members": "",
       "vehicle": "",
-      "equipment": "",
-      "contact": "  "
-    },
-    {
-      "id": 7,
-      "jobType": "FLANGE",
-      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-      "jobNo": "Job No. JB260390",
-      "depart": "06:00",
-      "arrive": "07:00",
-      "members": "คิง, อั๋น, ดำ",
-      "vehicle": "ผบ 6279 (แครี่บอย)",
-      "equipment": "TTFF-24 (New)",
-      "contact": "  ติดต่อช่าง มีน ทีฆทัศน์  095-8895865",
-      "detail": "Machine flange facing RF flange 10\" = 4 fl."
-    },
-    {
-      "id": 8,
-      "jobType": "OTHER",
-      "site": "ศูนย์โตโยต้า โขดหิน",
-      "jobNo": "-",
-      "depart": "08:30",
-      "arrive": "09:00",
-      "members": "ป๋อ",
-      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "",
       "contact": ""
     },
@@ -127,7 +128,7 @@
       "contact": ""
     }
   ],
-  "lastUpdated": "2026-12-24T11:42:37.051Z",
+  "lastUpdated": "2026-12-25T09:40:11.480Z",
   "updatedBy": "Nine",
-  "date": "24/12/2569"
+  "date": "25/12/2569"
 }
