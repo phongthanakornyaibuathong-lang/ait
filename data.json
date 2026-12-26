@@ -11,7 +11,7 @@
       "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "-",
       "contact": "ช่าง มีน 095-8895865",
-      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
+      "detail": "ดูงานและประสานงาน\nExchanger Cleaning u.4 Lucky"
     },
     {
       "id": 2,
@@ -20,11 +20,11 @@
       "jobNo": "Job No, JB260387",
       "depart": "06:30",
       "arrive": "08:00",
-      "members": "ทาม, โอ๊ด, บีม",
+      "members": "ทาม, บีม, อองรี",
       "vehicle": "ผบ 6278 (แครี่บอย)",
       "equipment": "TOFF-12",
       "contact": "ติดต่อช่าง โด่ง  094-7467526",
-      "detail": "Machine flange facing RF flange 1/2\"- 6\""
+      "detail": "Machine flange facing RF\nflange 1/2\"- 6\""
     },
     {
       "id": 3,
@@ -37,7 +37,7 @@
       "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "TSF 24",
       "contact": " ติดต่อช่าง โอม Watcharasak S. ",
-      "detail": "Pipe Cold Cutting & Bevel 24\" THK 50 mm. Mat's SS 321 งานตัดสลับValve"
+      "detail": " Pipe Cold Cutting & Bevel\n24\" THK 50 mm. Mat's SS 321 งานตัด\nสลับValve"
     },
     {
       "id": 4,
@@ -50,51 +50,51 @@
       "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "-",
       "contact": " ติดต่อช่าง โอม Watcharasak S. ",
-      "detail": "ประสานงานประชุม และดูแลงาน งานตัดสลับValve"
+      "detail": " ประสานงานประชุม และดูแล\nงาน งานตัดสลับValve"
     },
     {
       "id": 5,
       "jobType": "FLANGE",
       "site": "SCC ศรีราชา (Thaioil CFP Site)",
-      "jobNo": "Job No. JB260391",
-      "depart": "06:00",
-      "arrive": "07:00",
-      "members": "ฟีล์ม, ปลาย, อองรี",
+      "jobNo": "นำเครื่องมือออก",
+      "depart": "07:00",
+      "arrive": "08:30",
+      "members": "ปลาย, อองรี",
       "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
       "equipment": "TOFF 12 ",
       "contact": "ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014",
-      "detail": "Machine flange facing RF flange 2\" 6\""
+      "detail": "นำเครื่องมือออกจากหน้า\nงานกลับ Shop AITS"
     },
     {
       "id": 6,
       "jobType": "BOLT",
-      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-      "jobNo": "Site Survey ",
+      "site": "SCC ศรีราชา (Thai oil CFP Site)",
+      "jobNo": "Job No, JB260392",
       "depart": "06:30",
       "arrive": "08:00",
-      "members": "นัฐ, แชมป์, อั๋น",
-      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
-      "equipment": "",
-      "contact": "  ติดต่อช่าง หนุ่ม อนุชิต 095-2874798",
-      "detail": "ดูหน้างาน \n- Tension 16\"CL2500,4500 ประมาณ 10 Joint +++ \n- Hydraulic \n- Hand Torque"
+      "members": "นัฐ, แชมป์, คิว",
+      "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+      "equipment": "Hydraulic torque Ele.",
+      "contact": "ช่าง มีน 095-8895865",
+      "detail": "orque Bolt Tube plug\nsheet E-10639 1-3/8\"x12UNF AF 42 mm.\nค่าทอร์ก 686 Nm."
     },
     {
       "id": 7,
       "jobType": "COLD_CUT",
-      "site": "Q-tech (Thai oil (CFP) Site)/Brown field ",
-      "jobNo": "Site Survey ",
-      "depart": "08:30",
-      "arrive": "10:00",
-      "members": "เป้, คิง",
-      "vehicle": "ผบ 6279 (แครี่บอย)",
-      "equipment": "",
-      "contact": "ติดต่อ ช่าง สุรชาติ (ช่างโต้ง)085-3886225 ",
-      "detail": "ดูหน้างาน \n-Cold Cut Pipe\nAlloy 16\" 6 จุดกับ 3 จุด "
+      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
+      "jobNo": "Job No. JB260393",
+      "depart": "06:30",
+      "arrive": "08:30",
+      "members": "อั๋น, คิง, ดำ",
+      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "equipment": "TSF 12",
+      "contact": " ติดต่อช่าง โด่ง  094-7467526",
+      "detail": "Pipe Cold Cutting & Bevel\n10\" SCH 160 Mat's CS"
     },
     {
       "id": 8,
       "jobType": "STANDBY",
-      "site": "ศูนย์โตโยต้า โขดหิน",
+      "site": "",
       "jobNo": "-",
       "depart": "",
       "arrive": "",
@@ -128,7 +128,7 @@
       "contact": ""
     }
   ],
-  "lastUpdated": "2026-12-25T11:21:34.341Z",
+  "lastUpdated": "2026-12-26T10:49:43.603Z",
   "updatedBy": "Nine",
-  "date": "25/12/2569"
+  "date": "26/12/2569"
 }
