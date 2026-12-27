@@ -5,7 +5,7 @@
       "day_th": "28 ธันวาคม 2569",
       "dateKey": "2026-12-28",
       "savedAt": "2026-12-28T00:00:00.000Z",
-      "modifiedAt": "2026-12-26T10:49:49.318Z",
+      "modifiedAt": "2026-12-27T10:43:59.050Z",
       "teams": [
         {
           "id": 1,
@@ -17,19 +17,21 @@
           "members": "บิ๊ก",
           "vehicle": "ผบ 7869 (แค็บบรรทุก)",
           "equipment": "-",
-          "contact": "ช่าง มีน 095-8895865"
+          "contact": "ช่าง มีน 095-8895865",
+          "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
         },
         {
           "id": 2,
           "jobType": "FLANGE",
-          "site": "Shino thai  แหลมฉบัง  (yard 32 ไร่)",
-          "jobNo": "Job No, JB260387",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "ทาม, บีม, อองรี",
-          "vehicle": "ผบ 6278 (แครี่บอย)",
-          "equipment": "TOFF-12",
-          "contact": "ติดต่อช่าง โด่ง  094-7467526"
+          "site": "UCS ศรีราชา (Thaioil CFP site)",
+          "jobNo": "Job No, JB260395",
+          "depart": "06:00",
+          "arrive": "07:30",
+          "members": "ทาม, คิง, ฟีล์ม, ปลาย",
+          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
+          "equipment": "TTFF-40",
+          "contact": "ติดต่อช่าง ศักรินทร์ (ใหญ่) 086-8864156",
+          "detail": "Machine flange facing RF flange 30\" 300# = 2 fl. Flange Overhead = 1 fl. "
         },
         {
           "id": 3,
@@ -130,11 +132,10 @@
       ]
     },
     {
-      "date": "27 ธันวาคม 2569",
-      "day_th": "27 ธันวาคม 2569",
+      "date": "27/12/2569",
+      "savedAt": "2026-12-27T10:43:59.111Z",
       "dateKey": "2026-12-27",
-      "savedAt": "2026-12-27T00:00:00.000Z",
-      "modifiedAt": "2026-12-26T10:55:51.408Z",
+      "modifiedAt": "2026-12-27T10:43:59.111Z",
       "teams": [
         {
           "id": 1,
@@ -11988,5 +11989,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T10:55:52.722Z"
+  "lastUpdated": "2026-12-27T10:43:59.111Z"
 }
