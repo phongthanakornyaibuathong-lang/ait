@@ -5,7 +5,7 @@
       "day_th": "28 ธันวาคม 2569",
       "dateKey": "2026-12-28",
       "savedAt": "2026-12-28T00:00:00.000Z",
-      "modifiedAt": "2026-12-27T10:46:50.749Z",
+      "modifiedAt": "2026-12-27T10:50:17.376Z",
       "teams": [
         {
           "id": 1,
@@ -61,26 +61,26 @@
         {
           "id": 5,
           "jobType": "FLANGE",
-          "site": "SCC ศรีราชา (Thaioil CFP Site)",
-          "jobNo": "นำเครื่องมือออก",
-          "depart": "07:00",
-          "arrive": "08:30",
-          "members": "ปลาย, อองรี",
-          "vehicle": "ผข 6821 (กระบะแค๊บ รถเช่า)",
-          "equipment": "TOFF 12 ",
+          "site": "Shino thai  แหลมฉบัง  (yard 32 ไร่)",
+          "jobNo": "เช็คเครื่อง เครื่อง Cold Cut ส่งลูกค้า ",
+          "depart": "08:30",
+          "arrive": "10:00",
+          "members": "กรานต์, เป้",
+          "vehicle": "งค-1643 (เก๋ง BYD)",
+          "equipment": "",
           "contact": "ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014"
         },
         {
           "id": 6,
-          "jobType": "BOLT",
-          "site": "SCC ศรีราชา (Thai oil CFP Site)",
-          "jobNo": "Job No, JB260392",
-          "depart": "06:30",
-          "arrive": "08:00",
-          "members": "นัฐ, แชมป์, คิว",
-          "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
-          "equipment": "Hydraulic torque Ele.",
-          "contact": "ช่าง มีน 095-8895865"
+          "jobType": "STANDBY",
+          "site": "",
+          "jobNo": "",
+          "depart": "",
+          "arrive": "",
+          "members": "",
+          "vehicle": "",
+          "equipment": "",
+          "contact": ""
         },
         {
           "id": 7,
@@ -92,7 +92,8 @@
           "members": "อั๋น, ดำ, โอ๊ด",
           "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
           "equipment": "TSF 12",
-          "contact": " ติดต่อช่าง โด่ง  094-7467526"
+          "contact": " ติดต่อช่าง โด่ง  094-7467526",
+          "detail": "Pipe Cold Cutting & Bevel 10\" SCH 160 Mat's CS"
         },
         {
           "id": 8,
@@ -134,9 +135,9 @@
     },
     {
       "date": "27/12/2569",
-      "savedAt": "2026-12-27T10:46:51.570Z",
+      "savedAt": "2026-12-27T10:50:17.393Z",
       "dateKey": "2026-12-27",
-      "modifiedAt": "2026-12-27T10:46:51.570Z",
+      "modifiedAt": "2026-12-27T10:50:17.393Z",
       "teams": [
         {
           "id": 1,
@@ -11990,5 +11991,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-27T10:46:51.570Z"
+  "lastUpdated": "2026-12-27T10:50:17.393Z"
 }
