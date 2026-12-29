@@ -2,16 +2,15 @@
   "teams": [
     {
       "id": 1,
-      "jobType": "OTHER",
-      "site": "SCC ศรีราชา (Thai oil CFP Site)",
-      "jobNo": "Job No, JB260365",
-      "depart": "06:00",
-      "arrive": "07:00",
-      "members": "บิ๊ก",
-      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+      "jobType": "STANDBY",
+      "site": ")",
+      "jobNo": "",
+      "depart": "",
+      "arrive": "",
+      "members": "",
+      "vehicle": "",
       "equipment": "-",
-      "contact": "ช่าง มีน 095-8895865",
-      "detail": "ดูงานและประสานงาน Exchanger Cleaning บ.4 Lucky"
+      "contact": ""
     },
     {
       "id": 2,
@@ -20,11 +19,11 @@
       "jobNo": "Job No, JB260395",
       "depart": "06:00",
       "arrive": "07:30",
-      "members": "ทาม, คิง, ฟีล์ม, ปลาย",
+      "members": "ทาม, คิง, คิว",
       "vehicle": "ผท 6057 (กระบะแค๊บ รถเช่า)",
-      "equipment": "TTFF-40",
+      "equipment": "TTFF-24",
       "contact": "ติดต่อช่าง ศักรินทร์ (ใหญ่) 086-8864156",
-      "detail": "Machine flange facing RF flange 30\" 300# = 2 fl. Flange Overhead = 1 fl. "
+      "detail": "Machine flange facing RF flange 10\" 150# = 2 Flange "
     },
     {
       "id": 3,
@@ -49,19 +48,20 @@
       "members": "โอม",
       "vehicle": "ผบ 7869 (แค็บบรรทุก)",
       "equipment": "-",
-      "contact": " ติดต่อช่าง โอม Watcharasak S. "
+      "contact": " ติดต่อช่าง โอม Watcharasak S. ",
+      "detail": "ขับรถรับส่ง งานตัดสลับValve"
     },
     {
       "id": 5,
-      "jobType": "FLANGE",
-      "site": "Shino thai  แหลมฉบัง  (yard 32 ไร่)",
-      "jobNo": "เช็คเครื่อง เครื่อง Cold Cut ส่งลูกค้า ",
-      "depart": "08:30",
-      "arrive": "10:00",
-      "members": "กรานต์, เป้",
-      "vehicle": "งค-1643 (เก๋ง BYD)",
+      "jobType": "STANDBY",
+      "site": "",
+      "jobNo": "",
+      "depart": "",
+      "arrive": "",
+      "members": "",
+      "vehicle": "",
       "equipment": "",
-      "contact": "ติดต่อช่าง.ภูมินทร์  (พี่กัปตัน) 080-0471014"
+      "contact": ""
     },
     {
       "id": 6,
@@ -71,23 +71,22 @@
       "depart": "13:00",
       "arrive": "17:30",
       "members": "นาย, ป๋อ, บีม, อองรี",
-      "vehicle": "ผบ 7869 (แค็บบรรทุก)",
+      "vehicle": "ผบ 6279 (แครี่บอย)",
       "equipment": "Robot tool",
-      "contact": "",
-      "detail": "มี ผรม. 1 คน เดินทางไปนอนค้างคืน  เพื่อทำงานเปลี่ยน seal แกน 1 แกน 2 IRB6640 \nอบรม 29/12/2026 9:00 น. "
+      "contact": "คุณทีฆายุ  แทนทอง 080-0511286",
+      "detail": "ผรม. 1 คน นอนค้างคืน  ถึงหน้างาน 08.30น อบรม 09:00 น.\nงานปลี่ยน seal แกน 1 แกน 2 IRB6640 มี A FRAME"
     },
     {
       "id": 7,
-      "jobType": "COLD_CUT",
-      "site": "Shino thai  ศรีราชา (Thaioil (CFP) Site)",
-      "jobNo": "Job No. JB260393",
-      "depart": "06:30",
-      "arrive": "08:30",
-      "members": "อั๋น, ดำ, โอ๊ด",
-      "vehicle": "2ฒษ 2857 (มีแครี่บอย)",
+      "jobType": "STANDBY",
+      "site": "",
+      "jobNo": "",
+      "depart": "",
+      "arrive": "",
+      "members": "",
+      "vehicle": "",
       "equipment": "TSF 12",
-      "contact": " ติดต่อช่าง โด่ง  094-7467526",
-      "detail": "Pipe Cold Cutting & Bevel 10\" SCH 160 Mat's CS"
+      "contact": ""
     },
     {
       "id": 8,
@@ -126,7 +125,7 @@
       "contact": ""
     }
   ],
-  "lastUpdated": "2026-12-28T10:43:00.712Z",
+  "lastUpdated": "2026-12-29T10:21:20.347Z",
   "updatedBy": "Nine",
-  "date": "28/12/2569"
+  "date": "29/12/2569"
 }
